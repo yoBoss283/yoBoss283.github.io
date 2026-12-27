@@ -87,6 +87,8 @@
     color: var(--ink-soft);
   }
 
+  .when strong { color: var(--pine-deep); font-weight: 650; }
+
   .next {
     display: inline-flex;
     flex-wrap: wrap;
@@ -217,6 +219,42 @@
     color: #ffffff;
     font-weight: 650;
   }
+
+  /* ---------- Public guidelines ---------- */
+
+  .guide {
+    margin: 4px 0 0;
+    padding: 0;
+  }
+
+  .guide > div {
+    display: grid;
+    grid-template-columns: 82px 1fr;
+    gap: 4px 14px;
+    align-items: baseline;
+    padding: 11px 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .guide > div:first-child { border-top: 0; padding-top: 4px; }
+  .guide > div:last-child { padding-bottom: 0; }
+
+  .guide dt {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .guide dd {
+    margin: 0;
+    font-size: 0.97rem;
+    line-height: 1.45;
+    color: var(--ink-soft);
+  }
+
+  .guide dd strong { color: var(--pine-deep); }
 
   /* ---------- Schedule timeline ---------- */
 
@@ -374,8 +412,6 @@
     color: #ffffff;
   }
 
-  .slot .tick[data-tick="start"] { border-color: #cfc6b1; background: #faf6ec; color: var(--ink-soft); }
-  .slot .tick[data-tick="start"][aria-pressed="true"] { background: #6f6a5a; border-color: #6f6a5a; color: #fff; }
   .slot.walk .tick { border-color: #e0b79f; background: #fdf4ec; color: var(--clay-deep); }
   .slot.walk .tick[aria-pressed="true"] { background: var(--clay); border-color: var(--clay); color: #fff; }
   .slot.admin .tick { border-color: #d3c9b2; background: #faf6ec; color: var(--ink-soft); }
@@ -597,7 +633,7 @@
   <header class="masthead">
     <p class="eyebrow">Teacher’s run sheet <span class="dot">·</span> for my own eyes</p>
     <h1>Meditation Day</h1>
-    <p class="when">Last Sunday of every month<br>1:00 pm – 5:00 pm · Malaysian time (GMT+8)</p>
+    <p class="when">Shared publicly as <strong>Sunday Practice Afternoons</strong><br>Last Sunday of every month · 1:00 pm – 5:00 pm<br>Malaysian time (GMT+8) · arrive from 12:45 pm</p>
     <p class="next" id="next-date" hidden>
       <span class="next-label" id="next-label">Next</span>
       <span id="next-value"></span>
@@ -609,7 +645,7 @@
     <h2 id="purpose-title"><span class="num">01</span> Before we begin</h2>
     <p class="lead">Silence is the main teacher today. <span>Not me.</span></p>
     <ul>
-      <li><strong>Silence from the start.</strong> Tell them plainly: this afternoon is spent in silence. Then I keep it too.</li>
+      <li><strong>Noble silence from the start.</strong> Tell them plainly: this afternoon is spent in silence. Then I keep it too.</li>
       <li><strong>The main part is not my talking.</strong> We sit together. That is what we came for. My words only set the frame.</li>
       <li><strong>Why silence.</strong> We take one thing out of ordinary life and sit together quietly. Be comfortable with silence. Be comfortable with yourself. In that quiet, allow yourself to experience yourself fully, without needing other people.</li>
       <li><strong>It can feel strange.</strong> That is all right. It is not a test. It is an opportunity to see oneself.</li>
@@ -617,65 +653,78 @@
     </ul>
   </section>
 
-  <!-- 02 · Schedule -->
+  <!-- 02 · Public guidelines -->
+  <section class="card" aria-labelledby="guide-title">
+    <h2 id="guide-title"><span class="num">02</span> What they have been told</h2>
+    <p class="hint">The public guidelines for Sunday Practice Afternoons. Everyone is welcome. Hold to these.</p>
+    <dl class="guide">
+      <div><dt>Language</dt><dd>A mix of English and basic conversational Cantonese, so everyone feels included.</dd></div>
+      <div><dt>Arrival</dt><dd>12:45 pm – 1:00 pm for arrival and seat setup.</dd></div>
+      <div><dt>Start</dt><dd><strong>Strictly 1:00 pm.</strong> No entry after 1:00 pm.</dd></div>
+      <div><dt>Leaving</dt><dd>People may leave earlier if needed, or stay until the end.</dd></div>
+      <div><dt>Silence</dt><dd>Noble silence is observed throughout the practice.</dd></div>
+    </dl>
+  </section>
+
+  <!-- 03 · Schedule -->
   <section class="card" id="schedule" aria-labelledby="schedule-title">
-    <h2 id="schedule-title"><span class="num">02</span> The afternoon, loosely</h2>
-    <p class="hint">Times are a guide, not a rule. Tick as we go. Ticks clear each day.</p>
+    <h2 id="schedule-title"><span class="num">03</span> The afternoon, loosely</h2>
+    <p class="hint">Matches the public schedule. Tick as we go; ticks clear each day.</p>
 
     <ol class="timeline">
-      <li class="slot start">
-        <div class="slot-when"><span class="time">1:00 pm</span><span class="dur">15 min</span></div>
-        <h3>Start</h3>
-        <p class="cue">Welcome everyone. Ask for silence from the very start. Phones away. Say how the afternoon will go.</p>
-        <button class="tick" type="button" data-tick="start" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
+      <li class="slot admin">
+        <div class="slot-when"><span class="time">12:45 pm</span><span class="dur">15 min</span></div>
+        <h3>Arrival &amp; seat setup</h3>
+        <p class="cue">People arrive from 12:45 pm. Seats ready and everyone settled before the strict 1:00 pm start.</p>
+        <button class="tick" type="button" data-tick="arrival" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
       </li>
 
-      <li class="slot admin">
-        <div class="slot-when"><span class="time">1:15 pm</span><span class="dur">about 10 min</span></div>
-        <h3>Introduction</h3>
-        <p class="cue">Why we are here: the main part is silence, not my talk. Sitting together, the purpose of silence, and that there are different types of meditation. Explain the walking rules before we walk.</p>
-        <button class="tick" type="button" data-tick="intro" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
+      <li class="slot start">
+        <div class="slot-when"><span class="time">1:00 pm</span><span class="dur">15 min</span></div>
+        <h3>Welcome &amp; orientation</h3>
+        <p class="cue">Strict start at 1:00 pm: no entry after. Welcome everyone and ask for noble silence from now on. Say that the main part is silence, not my talk, and why we keep it. Mention the language mix (English and basic conversational Cantonese), that people may leave earlier or stay to the end, and explain the walking rules before we walk.</p>
+        <button class="tick" type="button" data-tick="welcome" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
       </li>
 
       <li class="slot sit">
-        <div class="slot-when"><span class="time">1:25 pm</span><span class="dur">45 min</span></div>
+        <div class="slot-when"><span class="time">1:15 pm</span><span class="dur">45 min</span></div>
         <h3>Sitting 1</h3>
-        <p class="cue">We sit together in silence. Nothing to fill.</p>
+        <p class="cue">We sit together in noble silence. Nothing to fill.</p>
         <button class="tick" type="button" data-tick="sit1" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
       </li>
 
       <li class="slot walk">
-        <div class="slot-when"><span class="time">2:10 pm</span><span class="dur">30 min</span></div>
+        <div class="slot-when"><span class="time">2:00 pm</span><span class="dur">30 min</span></div>
         <h3>Walking 1</h3>
         <p class="cue">Dismiss the sitting. Give short instructions on how to walk, then the rules: off the paths, away from the tunnel, one straight line, do not cross. <a href="#walking">See the walking rules</a>.</p>
         <button class="tick" type="button" data-tick="walk1" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
       </li>
 
       <li class="slot sit">
-        <div class="slot-when"><span class="time">2:40 pm</span><span class="dur">45 min</span></div>
+        <div class="slot-when"><span class="time">2:30 pm</span><span class="dur">45 min</span></div>
         <h3>Sitting 2</h3>
-        <p class="cue">They come back from walking. We sit together in silence.</p>
+        <p class="cue">They come back from walking. We sit together in noble silence.</p>
         <button class="tick" type="button" data-tick="sit2" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
       </li>
 
       <li class="slot walk">
-        <div class="slot-when"><span class="time">3:25 pm</span><span class="dur">30 min</span></div>
+        <div class="slot-when"><span class="time">3:15 pm</span><span class="dur">30 min</span></div>
         <h3>Walking 2</h3>
         <p class="cue">Dismiss the sitting. Same walking instructions and the same rules: stay off the paths, away from the tunnel, in one straight line, without crossing.</p>
         <button class="tick" type="button" data-tick="walk2" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
       </li>
 
       <li class="slot sit">
-        <div class="slot-when"><span class="time">3:55 pm</span><span class="dur">45 min</span></div>
+        <div class="slot-when"><span class="time">3:45 pm</span><span class="dur">45 min</span></div>
         <h3>Sitting 3</h3>
-        <p class="cue">They come back. Last sitting: we sit together in silence.</p>
+        <p class="cue">They come back. Last sitting: we sit together in noble silence.</p>
         <button class="tick" type="button" data-tick="sit3" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
       </li>
 
       <li class="slot admin">
-        <div class="slot-when"><span class="time">4:40 pm</span><span class="dur">about 20 min</span></div>
+        <div class="slot-when"><span class="time">4:30 pm</span><span class="dur">30 min</span></div>
         <h3>Q&amp;A</h3>
-        <p class="cue">Often there is just enough time for questions and answers.</p>
+        <p class="cue">Open for questions and answers, until 5:00 pm. Often there is just enough time for them.</p>
         <button class="tick" type="button" data-tick="qa" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
       </li>
     </ol>
@@ -683,9 +732,9 @@
     <p class="finish"><strong>5:00 pm</strong> <span>Thank you and close. <a href="#closing" style="color: var(--pine); font-weight: 600; text-underline-offset: 3px;">The four thank-yous</a></span></p>
   </section>
 
-  <!-- 03 · Walking meditation -->
+  <!-- 04 · Walking meditation -->
   <section class="card walk-card" id="walking" aria-labelledby="walking-title">
-    <h2 id="walking-title"><span class="num">03</span> Walking meditation</h2>
+    <h2 id="walking-title"><span class="num">04</span> Walking meditation</h2>
     <p class="hint">Two rounds of 30 minutes: after the first sitting and after the second.</p>
     <p class="walk-intro">Before we set off, I give a few short instructions on <strong>how to walk</strong>. Then the rules, plainly:</p>
     <ol class="rules">
@@ -696,9 +745,9 @@
     </ol>
   </section>
 
-  <!-- 04 · Closing thanks -->
+  <!-- 05 · Closing thanks -->
   <section class="card" id="closing" aria-labelledby="closing-title">
-    <h2 id="closing-title"><span class="num">04</span> At the end, thank you</h2>
+    <h2 id="closing-title"><span class="num">05</span> At the end, thank you</h2>
     <p class="hint">Before everyone leaves, these four things:</p>
     <ul class="checklist">
       <li><button class="tick" type="button" data-tick="thanks-all" aria-pressed="false"><span class="box" aria-hidden="true"></span><span>Thank everyone for coming.</span></button></li>
@@ -709,9 +758,9 @@
     <p class="closing-line">Then let the silence close the day.</p>
   </section>
 
-  <!-- 05 · Notes -->
+  <!-- 06 · Notes -->
   <section class="card notes-card" aria-labelledby="notes-title">
-    <h2 id="notes-title"><span class="num">05</span> My notes today</h2>
+    <h2 id="notes-title"><span class="num">06</span> My notes today</h2>
     <p class="hint">Comments for next time. Saved on this phone only, and cleared when the day changes.</p>
     <label for="notes" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;">Notes for today</label>
     <textarea id="notes" rows="5" placeholder="What worked, what to change, what to remember for next month…" autocapitalize="sentences" spellcheck="true"></textarea>
