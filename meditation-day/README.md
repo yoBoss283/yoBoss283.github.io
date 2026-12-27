@@ -11,8 +11,8 @@ A small, phone-first page that the teacher keeps open during the monthly Sunday 
 1. **What they have been told** (soft sage green) – the public guidelines: language, arrival, strict start, leaving, noble silence.
 2. **House rules & practical reminders** (soft butter sand) – the things the teacher tends to forget to say at the start: phones completely off, no pictures except Mei Ken for the group, no talking, no eating inside the monastery, drinking and water, toilets, leaving at any time, thanking everyone for coming, and asking whether there are any first timers. Each row has a small tick box.
 3. **Before we begin** (soft eucalyptus) – the heart of the day: silence is the main teacher, not the talk. It can be difficult or it may not be, so bear with it and figure out what works; I can only guide you, you walk it. Also the bell that ends each sitting and walk, the purpose of silence, and what to tell people. Each item has a small tick box.
-4. **For beginners** (soft stone) – used after the first sitting: ask if anyone is new, take them aside, show how to sit (changing legs, using cushions, or a chair), and explain that attention can be trained, like a young person learning to drive (everything feels overwhelming at first), what to look at and look for, and that it is difficult at first but we get used to it. Each item has a small tick box.
-5. **Walking meditation** (soft terracotta) – short walking instructions, the bell that ends each walk, and the four rules for the walking area. The bell note and each rule have a small tick box.
+4. **Walking meditation** (soft terracotta) – short walking instructions, the bell that ends each walk, and the four rules for the walking area. The bell note and each rule have a small tick box.
+5. **For beginners** (soft stone) – used after the first sitting: take beginners aside and show how to sit (changing legs, using cushions, or a chair), and explain that attention can be trained, like a young person learning to drive (everything feels overwhelming at first), what to look at and look for, and that it is difficult at first but we get used to it. The first-timers question lives in House rules, so it is not repeated here. Each item has a small tick box.
 6. **At the end, thank you** (soft dusty rose) – six closing things as a tick list: four thank-yous, the monthly last-Sunday reminder, and asking everyone to pick up their cushions and mats and put them back at the front.
 7. **My notes today** (soft lavender) – a free-text box for comments to carry to next month.
 8. **The afternoon, loosely** (soft powder blue) – at the very bottom: a compact times-and-titles schedule from 12:45 pm arrival to 5:00 pm close, with a tick button on each part. No descriptions.
@@ -41,7 +41,7 @@ A small, phone-first page that the teacher keeps open during the monthly Sunday 
 
 ## For beginners (after the first sitting)
 
-- Ask if anyone is here for the first time, and take them aside after the first sitting.
+- Take aside anyone who is new, after the first sitting. (Ask the first-timers question earlier, at the end of House rules.)
 - Show the ways of sitting: how to change your legs, how to use the cushions, and that sitting on a chair is fine too.
 - Mindfulness and attention are things we learn and improve.
 - Like a young person learning to drive: everything feels overwhelming at first, and our mind can feel like that too.
