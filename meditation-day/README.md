@@ -10,7 +10,7 @@ A small, phone-first page that the teacher keeps open during the monthly Sunday 
 
 1. **What they have been told** (soft sage green) – the public guidelines: language, arrival, strict start, leaving, noble silence.
 2. **House rules & practical reminders** (soft butter sand) – the things the teacher tends to forget to say at the start: phones completely off, no pictures except Mei Ken for the group, no talking, no eating inside the monastery, drinking and water, toilets, leaving at any time, thanking everyone for coming, and asking whether there are any first timers. Each row has a small tick box.
-3. **Before we begin** (soft eucalyptus) – the heart of the day: silence is the main teacher, not the talk. Thanking everyone for coming, the bell that ends each sitting and walk, the purpose of silence, and what to tell people. Each item has a small tick box.
+3. **Before we begin** (soft eucalyptus) – the heart of the day: silence is the main teacher, not the talk. It can be difficult or it may not be, so bear with it and figure out what works; I can only guide you, you walk it. Also the bell that ends each sitting and walk, the purpose of silence, and what to tell people. Each item has a small tick box.
 4. **Walking meditation** (soft terracotta) – short walking instructions, the bell that ends each walk, and the four rules for the walking area. The bell note and each rule have a small tick box.
 5. **At the end, thank you** (soft dusty rose) – six closing things as a tick list: four thank-yous, the monthly last-Sunday reminder, and asking everyone to pick up their cushions and mats and put them back at the front.
 6. **My notes today** (soft lavender) – a free-text box for comments to carry to next month.
