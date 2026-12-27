@@ -220,7 +220,20 @@
     font-weight: 650;
   }
 
-  /* ---------- Public guidelines ---------- */
+  /* ---------- 01 · What they have been told (soft sage) ---------- */
+
+  .told-card {
+    background: linear-gradient(180deg, #f4faf5 0%, #e8f3eb 100%);
+    border-color: #c9dfcf;
+  }
+
+  .told-card h2 { color: #1f4a3d; }
+  .told-card h2 .num { color: #2a6b54; }
+  .told-card .hint { color: #466456; }
+  .told-card .guide > div { border-top-color: #d0e4d5; }
+  .told-card .guide dt { color: #2a6b54; }
+  .told-card .guide dd { color: #31473e; }
+  .told-card .guide dd strong { color: #1f4237; }
 
   .guide {
     margin: 4px 0 0;
@@ -256,14 +269,20 @@
 
   .guide dd strong { color: var(--pine-deep); }
 
+  /* ---------- 02 · House rules (soft butter sand) ---------- */
+
   .house-card {
-    background: linear-gradient(180deg, #fbfdf9 0%, #f4f8f2 100%);
-    border-color: #d3e0d3;
+    background: linear-gradient(180deg, #fdf9ee 0%, #f8efd7 100%);
+    border-color: #e7d8b2;
   }
 
-  .house-card .guide dt { color: var(--pine); }
-  .house-card .guide > div { border-top-color: #dbe6da; }
-  .house-card .hint { color: #52665a; }
+  .house-card h2 { color: #5a4115; }
+  .house-card h2 .num { color: #80601a; }
+  .house-card .guide dt { color: #7c5c15; }
+  .house-card .guide > div { border-top-color: #eadfbf; }
+  .house-card .guide dd { color: #42392b; }
+  .house-card .guide dd strong { color: #5a4115; }
+  .house-card .hint { color: #6b5a35; }
 
   /* ---------- Schedule timeline ---------- */
 
@@ -427,7 +446,37 @@
   .slot.admin .tick[aria-pressed="true"] { background: var(--pine-deep); border-color: var(--pine-deep); color: #fff; }
   .slot.sit .tick[aria-pressed="true"] { background: var(--pine); border-color: var(--pine); color: #fff; }
 
-  /* ---------- Walking card ---------- */
+  /* ---------- 05 · The afternoon, loosely (soft powder blue) ---------- */
+
+  .schedule-card {
+    background: linear-gradient(180deg, #f3f8fc 0%, #e8f1f9 100%);
+    border-color: #cddfec;
+  }
+
+  .schedule-card h2 { color: #214a63; }
+  .schedule-card h2 .num { color: #2a6885; }
+  .schedule-card .hint { color: #4d6477; }
+  .schedule-card .slot { border-left-color: #c9dcea; }
+  .schedule-card .slot::before { background: #f1f7fc; }
+  .schedule-card .slot.sit::before { border-color: #2b6a80; }
+  .schedule-card .slot.sit.is-done::before { background: #2b6a80; }
+  .schedule-card .slot.sit .time { color: #1f5a70; }
+  .schedule-card .slot h3 { color: #1f3140; }
+  .schedule-card .cue { color: #35495a; }
+  .schedule-card .dur { background: rgba(255, 255, 255, 0.68); color: #4d6477; }
+  .schedule-card .slot.sit .tick { border-color: #9cc2d3; background: #f1f8fc; color: #1b5268; }
+  .schedule-card .slot.sit .tick[aria-pressed="true"] { background: #2b6a80; border-color: #2b6a80; color: #fff; }
+  .schedule-card .slot.admin .tick { border-color: #c3d3dd; background: rgba(255, 255, 255, 0.6); color: #3d5262; }
+  .schedule-card .slot.admin .tick[aria-pressed="true"] { background: #315b70; border-color: #315b70; color: #fff; }
+  .schedule-card .slot.walk .tick { background: rgba(255, 250, 244, 0.8); }
+  .schedule-card .finish {
+    background: rgba(255, 255, 255, 0.62);
+    border-color: #bcd3e3;
+    color: #35495a;
+  }
+  .schedule-card .finish strong { color: #1f526a; }
+
+  /* ---------- 03 · Walking card (soft terracotta) ---------- */
 
   .walk-card {
     background: linear-gradient(180deg, #fdf4ea 0%, #fcf0e4 100%);
@@ -435,6 +484,7 @@
   }
 
   .walk-card h2 { color: #5d3320; }
+  .walk-card h2 .num { color: #96492b; }
   .walk-card .hint { color: #7a5a48; }
 
   .bell-note {
@@ -497,7 +547,32 @@
 
   .rules strong { color: var(--clay-deep); }
 
-  /* ---------- Closing checklist ---------- */
+  /* ---------- 06 · Closing checklist (soft dusty rose) ---------- */
+
+  .closing-card {
+    background: linear-gradient(180deg, #fdf4f5 0%, #f9e9ed 100%);
+    border-color: #ebccd5;
+  }
+
+  .closing-card h2 { color: #6d2f45; }
+  .closing-card h2 .num { color: #9a3f5c; }
+  .closing-card .hint { color: #78505c; }
+  .closing-card .checklist .tick {
+    background: rgba(255, 253, 249, 0.72);
+    border-color: #ecd5db;
+    color: #3f2a32;
+  }
+  .closing-card .checklist .box { color: #8a3e58; }
+  .closing-card .checklist .tick[aria-pressed="true"] {
+    background: #f4dde4;
+    border-color: #d9a9b8;
+    color: #6d2f45;
+  }
+  .closing-card .checklist .tick[aria-pressed="true"] .box {
+    background: #8a3e58;
+    border-color: #8a3e58;
+  }
+  .closing-card .closing-line { color: #7a3b52; }
 
   .checklist {
     list-style: none;
@@ -573,8 +648,32 @@
 
   .notes-card textarea:focus {
     outline: none;
-    border-color: var(--pine);
-    box-shadow: 0 0 0 3px rgba(44, 90, 76, 0.16);
+    border-color: #6a4fa0;
+    box-shadow: 0 0 0 3px rgba(106, 79, 160, 0.18);
+  }
+
+  /* ---------- 07 · Notes (soft lavender) ---------- */
+
+  .notes-card {
+    background: linear-gradient(180deg, #f7f4fb 0%, #efe9f8 100%);
+    border-color: #d8cde9;
+  }
+
+  .notes-card h2 { color: #46356b; }
+  .notes-card h2 .num { color: #664d9a; }
+  .notes-card .hint { color: #5b5273; }
+  .notes-card textarea {
+    background: rgba(255, 253, 255, 0.82);
+    border-color: #d8cde9;
+    color: #2c2540;
+  }
+  .notes-card textarea::placeholder { color: #746a8b; }
+  .notes-card .status { color: #645b7d; }
+  .notes-card .reset { border-color: #cfc4e2; color: #5a4f75; }
+  .notes-card .reset.is-armed {
+    background: var(--clay-soft);
+    border-color: #e3b498;
+    color: var(--clay-deep);
   }
 
   .notes-foot {
@@ -662,22 +761,9 @@
     </p>
   </header>
 
-  <!-- 01 · Before we begin -->
-  <section class="card purpose" aria-labelledby="purpose-title">
-    <h2 id="purpose-title"><span class="num">01</span> Before we begin</h2>
-    <p class="lead">Silence is the main teacher today. <span>Not me.</span></p>
-    <ul>
-      <li><strong>Noble silence from the start.</strong> Tell them plainly: this afternoon is spent in silence. Then I keep it too.</li>
-      <li><strong>The main part is not my talking.</strong> We sit together. That is what we came for. My words only set the frame.</li>
-      <li><strong>Why silence.</strong> We take one thing out of ordinary life and sit together quietly. Be comfortable with silence. Be comfortable with yourself. In that quiet, allow yourself to experience yourself fully, without needing other people.</li>
-      <li><strong>It can feel strange.</strong> That is all right. It is not a test. It is an opportunity to see oneself.</li>
-      <li><strong>Different paths exist.</strong> Mention that there are different types of meditation, and encourage them to practise more often.</li>
-    </ul>
-  </section>
-
-  <!-- 02 · Public guidelines -->
-  <section class="card" aria-labelledby="guide-title">
-    <h2 id="guide-title"><span class="num">02</span> What they have been told</h2>
+  <!-- 01 · What they have been told -->
+  <section class="card told-card" aria-labelledby="guide-title">
+    <h2 id="guide-title"><span class="num">01</span> What they have been told</h2>
     <p class="hint">The public guidelines for Sunday Practice Afternoons. Everyone is welcome. Hold to these.</p>
     <dl class="guide">
       <div><dt>Language</dt><dd>A mix of English and basic conversational Cantonese, so everyone feels included.</dd></div>
@@ -688,9 +774,9 @@
     </dl>
   </section>
 
-  <!-- 03 · House rules and practical reminders -->
+  <!-- 02 · House rules and practical reminders -->
   <section class="card house-card" id="house" aria-labelledby="house-title">
-    <h2 id="house-title"><span class="num">03</span> House rules &amp; practical reminders</h2>
+    <h2 id="house-title"><span class="num">02</span> House rules &amp; practical reminders</h2>
     <p class="hint">Say these at the start, before we sit. Some people do not know the place or the house rules.</p>
     <dl class="guide">
       <div><dt>Phones</dt><dd><strong>Completely off, not on vibrate.</strong> Ask at the start, and check again if needed. Last time I asked four or five times and a phone still rang. I can hear a phone vibrating from all the way over here.</dd></div>
@@ -703,9 +789,36 @@
     </dl>
   </section>
 
-  <!-- 04 · Schedule -->
-  <section class="card" id="schedule" aria-labelledby="schedule-title">
-    <h2 id="schedule-title"><span class="num">04</span> The afternoon, loosely</h2>
+  <!-- 03 · Walking meditation -->
+  <section class="card walk-card" id="walking" aria-labelledby="walking-title">
+    <h2 id="walking-title"><span class="num">03</span> Walking meditation</h2>
+    <p class="hint">Two rounds, after the first sitting and after the second. Around 30 minutes each, but really until I ring the bell.</p>
+    <p class="bell-note"><strong>It ends with the bell.</strong> I ring the bell. Then everyone slowly comes back, and we start again.</p>
+    <p class="walk-intro">Before we set off, I give a few short instructions on <strong>how to walk</strong>. Then the rules, plainly:</p>
+    <ol class="rules">
+      <li><strong>Off the paths.</strong> Do not walk on the paths where people are walking towards something.</li>
+      <li><strong>Away from the tunnel.</strong> Do not walk there, and keep clear of the tunnel area.</li>
+      <li><strong>One straight line.</strong> Outside those places, people may walk in a straight line.</li>
+      <li><strong>Do not cross each other.</strong> Try to keep to your own line and not cross one another.</li>
+    </ol>
+  </section>
+
+  <!-- 04 · Before we begin -->
+  <section class="card purpose" aria-labelledby="purpose-title">
+    <h2 id="purpose-title"><span class="num">04</span> Before we begin</h2>
+    <p class="lead">Silence is the main teacher today. <span>Not me.</span></p>
+    <ul>
+      <li><strong>Noble silence from the start.</strong> Tell them plainly: this afternoon is spent in silence. Then I keep it too.</li>
+      <li><strong>The main part is not my talking.</strong> We sit together. That is what we came for. My words only set the frame.</li>
+      <li><strong>Why silence.</strong> We take one thing out of ordinary life and sit together quietly. Be comfortable with silence. Be comfortable with yourself. In that quiet, allow yourself to experience yourself fully, without needing other people.</li>
+      <li><strong>It can feel strange.</strong> That is all right. It is not a test. It is an opportunity to see oneself.</li>
+      <li><strong>Different paths exist.</strong> Mention that there are different types of meditation, and encourage them to practise more often.</li>
+    </ul>
+  </section>
+
+  <!-- 05 · Schedule -->
+  <section class="card schedule-card" id="schedule" aria-labelledby="schedule-title">
+    <h2 id="schedule-title"><span class="num">05</span> The afternoon, loosely</h2>
     <p class="hint">Matches the public schedule. Tick as we go; ticks clear each day.</p>
 
     <ol class="timeline">
@@ -769,22 +882,8 @@
     <p class="finish"><strong>5:00 pm</strong> <span>Thank you and close. <a href="#closing" style="color: var(--pine); font-weight: 600; text-underline-offset: 3px;">The four thank-yous</a></span></p>
   </section>
 
-  <!-- 05 · Walking meditation -->
-  <section class="card walk-card" id="walking" aria-labelledby="walking-title">
-    <h2 id="walking-title"><span class="num">05</span> Walking meditation</h2>
-    <p class="hint">Two rounds, after the first sitting and after the second. Around 30 minutes each, but really until I ring the bell.</p>
-    <p class="bell-note"><strong>It ends with the bell.</strong> I ring the bell. Then everyone slowly comes back, and we start again.</p>
-    <p class="walk-intro">Before we set off, I give a few short instructions on <strong>how to walk</strong>. Then the rules, plainly:</p>
-    <ol class="rules">
-      <li><strong>Off the paths.</strong> Do not walk on the paths where people are walking towards something.</li>
-      <li><strong>Away from the tunnel.</strong> Do not walk there, and keep clear of the tunnel area.</li>
-      <li><strong>One straight line.</strong> Outside those places, people may walk in a straight line.</li>
-      <li><strong>Do not cross each other.</strong> Try to keep to your own line and not cross one another.</li>
-    </ol>
-  </section>
-
   <!-- 06 · Closing thanks -->
-  <section class="card" id="closing" aria-labelledby="closing-title">
+  <section class="card closing-card" id="closing" aria-labelledby="closing-title">
     <h2 id="closing-title"><span class="num">06</span> At the end, thank you</h2>
     <p class="hint">Before everyone leaves, these four things:</p>
     <ul class="checklist">

@@ -8,13 +8,13 @@ A small, phone-first page that the teacher keeps open during the monthly Sunday 
 
 ## What is on the page
 
-1. **Before we begin** – the heart of the day: silence is the main teacher, not the talk. Purpose of silence and what to tell people.
-2. **What they have been told** – the public guidelines: language, arrival, strict start, leaving, noble silence.
-3. **House rules & practical reminders** – the things the teacher tends to forget to say at the start: phones completely off, no pictures, no talking, no eating inside the monastery, drinking and water, toilets, leaving at any time.
-4. **The afternoon, loosely** – the published time guide from 12:45 pm arrival to 5:00 pm close, Malaysian time, with short cues and a tick button for each part.
-5. **Walking meditation** – the reminder to give short walking instructions, the bell that ends each walk, and the four rules for the walking area.
-6. **At the end, thank you** – four closing thank-yous as a tick list.
-7. **My notes today** – a free-text box for comments to carry to next month.
+1. **What they have been told** (soft sage green) – the public guidelines: language, arrival, strict start, leaving, noble silence.
+2. **House rules & practical reminders** (soft butter sand) – the things the teacher tends to forget to say at the start: phones completely off, no pictures except Mei Ken for the group, no talking, no eating inside the monastery, drinking and water, toilets, leaving at any time.
+3. **Walking meditation** (soft terracotta) – the reminder to give short walking instructions, the bell that ends each walk, and the four rules for the walking area.
+4. **Before we begin** (deep forest green) – the heart of the day: silence is the main teacher, not the talk. Purpose of silence and what to tell people.
+5. **The afternoon, loosely** (soft powder blue) – the published time guide from 12:45 pm arrival to 5:00 pm close, Malaysian time, with short cues and a tick button for each part.
+6. **At the end, thank you** (soft dusty rose) – four closing thank-yous as a tick list.
+7. **My notes today** (soft lavender) – a free-text box for comments to carry to next month.
 
 ## Public guidelines (Sunday Practice Afternoons)
 
