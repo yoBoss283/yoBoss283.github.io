@@ -650,23 +650,6 @@
   .walk-card h2 .num { color: #96492b; }
   .walk-card .hint { color: #7a5a48; }
 
-  .bell-note {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin: 0 0 14px;
-    padding: 8px 6px 8px 14px;
-    border-radius: 14px;
-    background: rgba(255, 253, 248, 0.75);
-    border: 1px solid #e8cdb8;
-    font-size: 0.97rem;
-    line-height: 1.5;
-    color: #43342b;
-  }
-
-  .bell-note-text { flex: 1; min-width: 0; }
-  .bell-note strong { color: var(--clay-deep); }
-
   .walk-card .tick.check-only {
     flex: none;
     margin-right: -2px;
@@ -952,7 +935,7 @@
 <main class="page">
 
   <header class="masthead">
-    <p class="eyebrow">Teacher’s run sheet <span class="dot">·</span> for my own eyes</p>
+    <p class="eyebrow">Teacher’s run sheet</p>
     <h1>Meditation Day</h1>
     <p class="when">Shared publicly as <strong>Sunday Practice Afternoons</strong><br>Last Sunday of every month · 1:00 pm – 5:00 pm<br>Malaysian time (GMT+8) · arrive from 12:45 pm</p>
     <p class="next" id="next-date" hidden>
@@ -1007,14 +990,6 @@
   <section class="card walk-card" id="walking" aria-labelledby="walking-title">
     <h2 id="walking-title"><span class="num">04</span> Walking meditation</h2>
     <p class="hint">Two rounds, after the first sitting and after the second. Around 30 minutes each, but really until I ring the bell.</p>
-    <div class="bell-note">
-      <span class="bell-note-text"><strong>It ends with the bell.</strong> I ring the bell. Then everyone slowly comes back, and we start again.</span>
-      <button class="tick check-only" type="button" data-tick="walk-bell" aria-pressed="false" aria-label="Bell reminder"><span class="box" aria-hidden="true"></span></button>
-    </div>
-    <div class="bell-note">
-      <span class="bell-note-text"><strong>A few minutes to settle.</strong> After the bell, everyone slowly comes back. Give a few minutes for everyone to assemble before sitting down again.</span>
-      <button class="tick check-only" type="button" data-tick="walk-settle" aria-pressed="false" aria-label="Settling after the bell reminder"><span class="box" aria-hidden="true"></span></button>
-    </div>
     <p class="walk-intro">Before we set off, I take about <strong>five minutes</strong> to explain what walking meditation is and <strong>how to walk</strong>. Then the rules, plainly:</p>
     <ol class="rules">
       <li><span class="rule-text"><strong>Off the paths.</strong> Do not walk on the paths where people are walking towards something.</span><button class="tick check-only" type="button" data-tick="walk-rule-paths" aria-pressed="false" aria-label="Rule: off the paths"><span class="box" aria-hidden="true"></span></button></li>
