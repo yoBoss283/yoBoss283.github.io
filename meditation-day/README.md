@@ -9,12 +9,12 @@ A small, phone-first page that the teacher keeps open during the monthly Sunday 
 ## What is on the page
 
 1. **What they have been told** (soft sage green) – the public guidelines: language, arrival, strict start, leaving, noble silence.
-2. **House rules & practical reminders** (soft butter sand) – the things the teacher tends to forget to say at the start: phones completely off, no pictures except Mei Ken for the group, no talking, no eating inside the monastery, drinking and water, toilets, leaving at any time.
-3. **Walking meditation** (soft terracotta) – the reminder to give short walking instructions, the bell that ends each walk, and the four rules for the walking area.
-4. **Before we begin** (deep forest green) – the heart of the day: silence is the main teacher, not the talk. Purpose of silence and what to tell people.
-5. **The afternoon, loosely** (soft powder blue) – the published time guide from 12:45 pm arrival to 5:00 pm close, Malaysian time, with short cues and a tick button for each part.
-6. **At the end, thank you** (soft dusty rose) – four closing thank-yous as a tick list.
-7. **My notes today** (soft lavender) – a free-text box for comments to carry to next month.
+2. **House rules & practical reminders** (soft butter sand) – the things the teacher tends to forget to say at the start: phones completely off, no pictures except Mei Ken for the group, no talking, no eating inside the monastery, drinking and water, toilets, leaving at any time, and asking whether there are any first timers. Each row has a small tick box.
+3. **Before we begin** (soft eucalyptus) – the heart of the day: silence is the main teacher, not the talk. The bell ends each sitting and walk, the purpose of silence, and what to tell people. Each item has a small tick box.
+4. **Walking meditation** (soft terracotta) – short walking instructions, the bell that ends each walk, and the four rules for the walking area. The bell note and each rule have a small tick box.
+5. **At the end, thank you** (soft dusty rose) – six closing things as a tick list: four thank-yous, the monthly last-Sunday reminder, and asking everyone to pick up their cushions and mats and put them back at the front.
+6. **My notes today** (soft lavender) – a free-text box for comments to carry to next month.
+7. **The afternoon, loosely** (soft powder blue) – at the very bottom: a compact times-and-titles schedule from 12:45 pm arrival to 5:00 pm close, with a tick button on each part. No descriptions.
 
 ## Public guidelines (Sunday Practice Afternoons)
 
@@ -35,9 +35,24 @@ A small, phone-first page that the teacher keeps open during the monthly Sunday 
 - **Drinking:** drinking is fine. Point out where the water is.
 - **Toilets:** show where they are, in case anyone needs them.
 - **Leaving:** anyone can leave at any time. We still start together strictly at 1:00 pm, and everyone follows the house rules while here.
+- **First timers:** ask at the end of the house rules, "Is anyone here for the first time?" and welcome them.
+
+## The bell
+
+**Both sittings and walks end with the bell.** We sit around 45 minutes and walk around 30 minutes, but really each period lasts until the teacher rings the bell. At the walking bell, everyone slowly comes back, and then the next sitting starts. If a sitting or walk runs longer, the later times move with it; the schedule is the shape of the afternoon, not a clock.
+
+## Closing reminders (before everyone leaves)
+
+- Thank everyone for coming.
+- Remind them there are different types of meditation.
+- Encourage them to practise more often.
+- Thank the people who organise.
+- Remind everyone that this is held every last Sunday of the month.
+- Ask everyone to pick up their cushions and mats and put them back at the front.
 
 ## Ticks and notes
 
+- Tick boxes appear on the reminder rows in House rules, Before we begin and Walking meditation, on each closing item, and on each compact schedule row. They are small boxes with no words; the closing list and schedule keep their readable labels.
 - Ticks and notes are saved in the browser on the device where the page is open (simple browser storage, no account, no server).
 - They clear automatically when the calendar day changes in Malaysian time. A "Clear today's ticks & notes" button resets them by hand.
 - Nothing typed on the page is sent anywhere or saved in this repository.
@@ -50,15 +65,13 @@ Every last Sunday of the month, 1:00 pm to 5:00 pm (Asia/Kuala_Lumpur, GMT+8). T
 |---|---|---|
 | 12:45 pm | Arrival & seat setup | 15 min |
 | 1:00 pm | Welcome & orientation | 15 min |
-| 1:15 pm | Sitting 1 | 45 min |
+| 1:15 pm | Sitting 1 | about 45 min, until the bell |
 | 2:00 pm | Walking 1 | about 30 min, until the bell |
-| 2:30 pm | Sitting 2 | 45 min |
+| 2:30 pm | Sitting 2 | about 45 min, until the bell |
 | 3:15 pm | Walking 2 | about 30 min, until the bell |
-| 3:45 pm | Sitting 3 | 45 min |
+| 3:45 pm | Sitting 3 | about 45 min, until the bell |
 | 4:30 pm | Q&A | 30 min |
 | 5:00 pm | Thank you and close | – |
-
-**The bell ends each walk.** Walking lasts around 30 minutes, but really it lasts until the teacher rings the bell. At the bell, everyone slowly comes back, and then the next sitting starts. If a walk runs longer, the later times move with it; the public schedule is the shape of the afternoon, not a clock.
 
 ## How to update
 

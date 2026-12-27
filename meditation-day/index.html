@@ -160,31 +160,28 @@
     color: var(--muted);
   }
 
-  /* ---------- Before we begin ---------- */
+  /* ---------- 03 · Before we begin (soft eucalyptus) ---------- */
 
   .purpose {
-    background:
-      radial-gradient(500px 260px at 100% 0%, rgba(231, 201, 138, 0.13), rgba(231, 201, 138, 0) 70%),
-      var(--forest);
-    border-color: #1c382e;
-    color: var(--cream);
-    padding: 24px 20px 22px;
+    background: linear-gradient(180deg, #eff8f5 0%, #dff0ea 100%);
+    border-color: #bedbd2;
+    color: #2f463f;
   }
 
-  .purpose h2 { color: #fbf6e8; }
-  .purpose h2 .num { color: #e7c98a; }
+  .purpose h2 { color: #1f4a44; }
+  .purpose h2 .num { color: #2a7066; }
 
   .purpose .lead {
     margin: 2px 0 16px;
     font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
     font-size: 1.5rem;
     line-height: 1.28;
-    color: #fbf6e8;
+    color: #1f4a44;
   }
 
   .purpose .lead span {
     display: inline;
-    color: #e7c98a;
+    color: #96552b;
     font-style: italic;
   }
 
@@ -192,33 +189,41 @@
     list-style: none;
     margin: 0;
     padding: 0;
-    display: grid;
-    gap: 12px;
   }
 
   .purpose li {
-    position: relative;
-    padding-left: 18px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 11px 0;
+    border-top: 1px solid rgba(31, 74, 68, 0.13);
     font-size: 0.97rem;
     line-height: 1.5;
-    color: #ece5d3;
+    color: #2f463f;
   }
 
-  .purpose li::before {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 0.58em;
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: #e7c98a;
-  }
+  .purpose li:first-child { border-top: 0; padding-top: 2px; }
+  .purpose li:last-child { padding-bottom: 0; }
+
+  .purpose-text { flex: 1; min-width: 0; }
 
   .purpose strong {
-    color: #ffffff;
+    color: #173d37;
     font-weight: 650;
   }
+
+  .purpose .tick.check-only {
+    flex: none;
+    margin: -6px -10px -6px 0;
+    color: #2a7066;
+  }
+
+  .purpose .tick.check-only .box { border-color: #2a7066; }
+  .purpose .tick.check-only[aria-pressed="true"] .box {
+    background: #2a7066;
+    border-color: #2a7066;
+  }
+  .purpose .tick.check-only[aria-pressed="true"] .box::after { color: #ffffff; }
 
   /* ---------- 01 · What they have been told (soft sage) ---------- */
 
@@ -251,6 +256,23 @@
 
   .guide > div:first-child { border-top: 0; padding-top: 4px; }
   .guide > div:last-child { padding-bottom: 0; }
+
+  .guide > div.has-tick {
+    grid-template-columns: 76px minmax(0, 1fr) auto;
+    gap: 4px 8px;
+    align-items: center;
+    padding: 7px 0;
+  }
+
+  .guide > div.has-tick dt {
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+  }
+
+  .house-card .tick.check-only {
+    margin: -4px -10px -4px 0;
+    color: #8a6418;
+  }
 
   .guide dt {
     font-size: 0.7rem;
@@ -446,7 +468,97 @@
   .slot.admin .tick[aria-pressed="true"] { background: var(--pine-deep); border-color: var(--pine-deep); color: #fff; }
   .slot.sit .tick[aria-pressed="true"] { background: var(--pine); border-color: var(--pine); color: #fff; }
 
-  /* ---------- 05 · The afternoon, loosely (soft powder blue) ---------- */
+  /* Compact tick-only box: tap to mark a reminder done, no words needed */
+  .tick.check-only {
+    width: 44px;
+    min-width: 44px;
+    padding: 0;
+    gap: 0;
+    justify-content: center;
+    border: 0;
+    border-radius: 12px;
+    background: transparent;
+    color: var(--pine);
+    transition: transform 0.08s ease;
+  }
+
+  .tick.check-only .box {
+    width: 23px;
+    height: 23px;
+    border-radius: 7px;
+    border-width: 2px;
+  }
+
+  .tick.check-only[aria-pressed="true"] { background: transparent; }
+  .tick.check-only[aria-pressed="true"] .box { background: currentColor; }
+
+  /* ---------- 07 · The afternoon, loosely (soft powder blue) ---------- */
+
+  .agenda {
+    list-style: none;
+    margin: 2px 0 0;
+    padding: 0;
+  }
+
+  .agenda-row {
+    display: grid;
+    grid-template-columns: 72px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 0;
+    border-top: 1px solid #d3e3ee;
+  }
+
+  .agenda-row:first-child { border-top: 0; }
+
+  .agenda-time {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #1f5a70;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .agenda-title {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    font-size: 1.06rem;
+    font-weight: 600;
+    line-height: 1.22;
+    color: #1f3140;
+  }
+
+  .agenda-row.walk .agenda-time { color: var(--clay-deep); }
+  .agenda-row.admin .agenda-time { color: #4d6477; }
+  .agenda-row.is-done .agenda-title { color: #5f7788; }
+
+  .agenda-tick {
+    min-height: 44px;
+    padding: 0 11px 0 9px;
+    gap: 6px;
+    font-size: 0.8rem;
+    border-color: #9cc2d3;
+    background: #f1f8fc;
+    color: #1b5268;
+  }
+
+  .agenda-tick .box { width: 18px; height: 18px; border-radius: 6px; }
+
+  .agenda-row .agenda-tick[aria-pressed="true"] {
+    background: #2b6a80;
+    border-color: #2b6a80;
+    color: #fff;
+  }
+
+  .agenda-row.walk .agenda-tick { border-color: #e0b79f; background: #fdf4ec; color: var(--clay-deep); }
+  .agenda-row.walk .agenda-tick[aria-pressed="true"] { background: var(--clay); border-color: var(--clay); color: #fff; }
+  .agenda-row.admin .agenda-tick { border-color: #c3d3dd; background: rgba(255, 255, 255, 0.62); color: #3d5262; }
+  .agenda-row.admin .agenda-tick[aria-pressed="true"] { background: #315b70; border-color: #315b70; color: #fff; }
+
+  .agenda-row.end { border-top-style: dashed; border-top-color: #bcd3e3; }
+  .agenda-row.end .agenda-time { color: #6d2f45; }
+  .agenda-row.end .agenda-title { color: #6d2f45; }
+
+  /* ---------- Old powder-blue timeline palette (kept for compatibility) ---------- */
 
   .schedule-card {
     background: linear-gradient(180deg, #f3f8fc 0%, #e8f1f9 100%);
@@ -476,7 +588,7 @@
   }
   .schedule-card .finish strong { color: #1f526a; }
 
-  /* ---------- 03 · Walking card (soft terracotta) ---------- */
+  /* ---------- 04 · Walking card (soft terracotta) ---------- */
 
   .walk-card {
     background: linear-gradient(180deg, #fdf4ea 0%, #fcf0e4 100%);
@@ -488,8 +600,11 @@
   .walk-card .hint { color: #7a5a48; }
 
   .bell-note {
+    display: flex;
+    align-items: center;
+    gap: 10px;
     margin: 0 0 14px;
-    padding: 12px 14px;
+    padding: 8px 6px 8px 14px;
     border-radius: 14px;
     background: rgba(255, 253, 248, 0.75);
     border: 1px solid #e8cdb8;
@@ -498,7 +613,14 @@
     color: #43342b;
   }
 
+  .bell-note-text { flex: 1; min-width: 0; }
   .bell-note strong { color: var(--clay-deep); }
+
+  .walk-card .tick.check-only {
+    flex: none;
+    margin-right: -2px;
+    color: var(--clay);
+  }
 
   .walk-intro {
     margin: 0 0 14px;
@@ -520,7 +642,10 @@
   .rules li {
     counter-increment: rule;
     position: relative;
-    padding: 13px 14px 13px 52px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 6px 8px 52px;
     background: rgba(255, 253, 248, 0.72);
     border: 1px solid #f0dccb;
     border-radius: 14px;
@@ -529,11 +654,14 @@
     color: #3d3028;
   }
 
+  .rule-text { flex: 1; min-width: 0; }
+
   .rules li::before {
     content: counter(rule);
     position: absolute;
     left: 13px;
-    top: 12px;
+    top: 50%;
+    transform: translateY(-50%);
     width: 27px;
     height: 27px;
     border-radius: 50%;
@@ -725,7 +853,7 @@
   }
 
   .purpose button:focus-visible,
-  .purpose a:focus-visible { outline-color: #f0d38f; }
+  .purpose a:focus-visible { outline-color: #8a6418; }
 
   .footer {
     margin: 22px 4px 0;
@@ -773,131 +901,67 @@
       <div><dt>Silence</dt><dd>Noble silence is observed throughout the practice.</dd></div>
     </dl>
   </section>
-
   <!-- 02 · House rules and practical reminders -->
   <section class="card house-card" id="house" aria-labelledby="house-title">
     <h2 id="house-title"><span class="num">02</span> House rules &amp; practical reminders</h2>
     <p class="hint">Say these at the start, before we sit. Some people do not know the place or the house rules.</p>
     <dl class="guide">
-      <div><dt>Phones</dt><dd><strong>Completely off, not on vibrate.</strong> Ask at the start, and check again if needed. Last time I asked four or five times and a phone still rang. I can hear a phone vibrating from all the way over here.</dd></div>
-      <div><dt>Photos</dt><dd><strong>No taking pictures.</strong> Mei Ken is the one exception: she may take some pictures for the group, and they will be shared with everyone later.</dd></div>
-      <div><dt>Talking</dt><dd><strong>If you want to talk, don’t.</strong> Noble silence is observed throughout. People who do not know the place often like to talk; talking is usually the biggest thing to watch for.</dd></div>
-      <div><dt>Eating</dt><dd><strong>No eating in the monastery.</strong> If you need to eat, eat outside the monastery.</dd></div>
-      <div><dt>Drinking</dt><dd>Drinking is fine. Point out where the water is, over there.</dd></div>
-      <div><dt>Toilets</dt><dd>Show where the toilets are, in case anyone needs them.</dd></div>
-      <div><dt>Leaving</dt><dd><strong>You can leave at any time.</strong> Still, we start together at 1:00 pm, and everyone follows the house rules and keeps silence while here.</dd></div>
+      <div class="has-tick"><dt>Phones</dt><dd><strong>Completely off, not on vibrate.</strong> Ask at the start, and check again if needed. Last time I asked four or five times and a phone still rang. I can hear a phone vibrating from all the way over here.</dd><button class="tick check-only" type="button" data-tick="house-phones" aria-pressed="false" aria-label="Phones reminder"><span class="box" aria-hidden="true"></span></button></div>
+      <div class="has-tick"><dt>Photos</dt><dd><strong>No taking pictures.</strong> Mei Ken is the one exception: she may take some pictures for the group, and they will be shared with everyone later.</dd><button class="tick check-only" type="button" data-tick="house-photos" aria-pressed="false" aria-label="Photos reminder"><span class="box" aria-hidden="true"></span></button></div>
+      <div class="has-tick"><dt>Talking</dt><dd><strong>If you want to talk, don’t.</strong> Noble silence is observed throughout. People who do not know the place often like to talk; talking is usually the biggest thing to watch for.</dd><button class="tick check-only" type="button" data-tick="house-talking" aria-pressed="false" aria-label="Talking reminder"><span class="box" aria-hidden="true"></span></button></div>
+      <div class="has-tick"><dt>Eating</dt><dd><strong>No eating in the monastery.</strong> If you need to eat, eat outside the monastery.</dd><button class="tick check-only" type="button" data-tick="house-eating" aria-pressed="false" aria-label="Eating reminder"><span class="box" aria-hidden="true"></span></button></div>
+      <div class="has-tick"><dt>Drinking</dt><dd>Drinking is fine. Point out where the water is, over there.</dd><button class="tick check-only" type="button" data-tick="house-drinking" aria-pressed="false" aria-label="Drinking water reminder"><span class="box" aria-hidden="true"></span></button></div>
+      <div class="has-tick"><dt>Toilets</dt><dd>Show where the toilets are, in case anyone needs them.</dd><button class="tick check-only" type="button" data-tick="house-toilets" aria-pressed="false" aria-label="Toilets reminder"><span class="box" aria-hidden="true"></span></button></div>
+      <div class="has-tick"><dt>Leaving</dt><dd><strong>You can leave at any time.</strong> Still, we start together at 1:00 pm, and everyone follows the house rules and keeps silence while here.</dd><button class="tick check-only" type="button" data-tick="house-leaving" aria-pressed="false" aria-label="Leaving reminder"><span class="box" aria-hidden="true"></span></button></div>
+      <div class="has-tick"><dt>First timers</dt><dd><strong>Ask at the end: “Is anyone here for the first time?”</strong> Welcome them.</dd><button class="tick check-only" type="button" data-tick="house-first-timers" aria-pressed="false" aria-label="First timers question"><span class="box" aria-hidden="true"></span></button></div>
     </dl>
   </section>
-
-  <!-- 03 · Walking meditation -->
-  <section class="card walk-card" id="walking" aria-labelledby="walking-title">
-    <h2 id="walking-title"><span class="num">03</span> Walking meditation</h2>
-    <p class="hint">Two rounds, after the first sitting and after the second. Around 30 minutes each, but really until I ring the bell.</p>
-    <p class="bell-note"><strong>It ends with the bell.</strong> I ring the bell. Then everyone slowly comes back, and we start again.</p>
-    <p class="walk-intro">Before we set off, I give a few short instructions on <strong>how to walk</strong>. Then the rules, plainly:</p>
-    <ol class="rules">
-      <li><strong>Off the paths.</strong> Do not walk on the paths where people are walking towards something.</li>
-      <li><strong>Away from the tunnel.</strong> Do not walk there, and keep clear of the tunnel area.</li>
-      <li><strong>One straight line.</strong> Outside those places, people may walk in a straight line.</li>
-      <li><strong>Do not cross each other.</strong> Try to keep to your own line and not cross one another.</li>
-    </ol>
-  </section>
-
-  <!-- 04 · Before we begin -->
+  <!-- 03 · Before we begin -->
   <section class="card purpose" aria-labelledby="purpose-title">
-    <h2 id="purpose-title"><span class="num">04</span> Before we begin</h2>
+    <h2 id="purpose-title"><span class="num">03</span> Before we begin</h2>
     <p class="lead">Silence is the main teacher today. <span>Not me.</span></p>
     <ul>
-      <li><strong>Noble silence from the start.</strong> Tell them plainly: this afternoon is spent in silence. Then I keep it too.</li>
-      <li><strong>The main part is not my talking.</strong> We sit together. That is what we came for. My words only set the frame.</li>
-      <li><strong>Why silence.</strong> We take one thing out of ordinary life and sit together quietly. Be comfortable with silence. Be comfortable with yourself. In that quiet, allow yourself to experience yourself fully, without needing other people.</li>
-      <li><strong>It can feel strange.</strong> That is all right. It is not a test. It is an opportunity to see oneself.</li>
-      <li><strong>Different paths exist.</strong> Mention that there are different types of meditation, and encourage them to practise more often.</li>
+      <li class="purpose-item"><span class="purpose-text"><strong>Noble silence from the start.</strong> Tell them plainly: this afternoon is spent in silence. Then I keep it too.</span><button class="tick check-only" type="button" data-tick="purpose-silence" aria-pressed="false" aria-label="Noble silence reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li class="purpose-item"><span class="purpose-text"><strong>The main part is not my talking.</strong> We sit together. That is what we came for. My words only set the frame.</span><button class="tick check-only" type="button" data-tick="purpose-not-talk" aria-pressed="false" aria-label="Silence is the main part reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li class="purpose-item"><span class="purpose-text"><strong>The bell ends each period.</strong> We sit around 45 minutes and walk around 30 minutes, but really it is until I ring the bell. At the walking bell, everyone slowly comes back, and we start again.</span><button class="tick check-only" type="button" data-tick="purpose-bell" aria-pressed="false" aria-label="Bell endings reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li class="purpose-item"><span class="purpose-text"><strong>Why silence.</strong> We take one thing out of ordinary life and sit together quietly. Be comfortable with silence. Be comfortable with yourself. In that quiet, allow yourself to experience yourself fully, without needing other people.</span><button class="tick check-only" type="button" data-tick="purpose-why" aria-pressed="false" aria-label="Why silence reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li class="purpose-item"><span class="purpose-text"><strong>It can feel strange.</strong> That is all right. It is not a test. It is an opportunity to see oneself.</span><button class="tick check-only" type="button" data-tick="purpose-strange" aria-pressed="false" aria-label="Silence can feel strange reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li class="purpose-item"><span class="purpose-text"><strong>Different paths exist.</strong> Mention that there are different types of meditation, and encourage them to practise more often.</span><button class="tick check-only" type="button" data-tick="purpose-paths" aria-pressed="false" aria-label="Different types of meditation reminder"><span class="box" aria-hidden="true"></span></button></li>
     </ul>
   </section>
-
-  <!-- 05 · Schedule -->
-  <section class="card schedule-card" id="schedule" aria-labelledby="schedule-title">
-    <h2 id="schedule-title"><span class="num">05</span> The afternoon, loosely</h2>
-    <p class="hint">Matches the public schedule. Tick as we go; ticks clear each day.</p>
-
-    <ol class="timeline">
-      <li class="slot admin">
-        <div class="slot-when"><span class="time">12:45 pm</span><span class="dur">15 min</span></div>
-        <h3>Arrival &amp; seat setup</h3>
-        <p class="cue">People arrive from 12:45 pm. Seats ready and everyone settled before the strict 1:00 pm start.</p>
-        <button class="tick" type="button" data-tick="arrival" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
-      </li>
-
-      <li class="slot start">
-        <div class="slot-when"><span class="time">1:00 pm</span><span class="dur">15 min</span></div>
-        <h3>Welcome &amp; orientation</h3>
-        <p class="cue">Strict start at 1:00 pm: no entry after. Welcome everyone and ask for noble silence from now on. Say that the main part is silence, not my talk, and why we keep it. Mention the language mix (English and basic conversational Cantonese) and that people may leave earlier or stay to the end. Then the practical reminders: phones completely off, where the water and toilets are, no eating here, no pictures except Mei Ken, who may take some for the group, and the walking rules before we walk. <a href="#house">House reminders</a>.</p>
-        <button class="tick" type="button" data-tick="welcome" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
-      </li>
-
-      <li class="slot sit">
-        <div class="slot-when"><span class="time">1:15 pm</span><span class="dur">45 min</span></div>
-        <h3>Sitting 1</h3>
-        <p class="cue">We sit together in noble silence. Nothing to fill.</p>
-        <button class="tick" type="button" data-tick="sit1" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
-      </li>
-
-      <li class="slot walk">
-        <div class="slot-when"><span class="time">2:00 pm</span><span class="dur">about 30 min</span></div>
-        <h3>Walking 1</h3>
-        <p class="cue">Dismiss the sitting. Give short instructions on how to walk, then the rules: off the paths, away from the tunnel, one straight line, do not cross. They walk until I ring the bell; at the bell everyone slowly comes back, and then we start again. <a href="#walking">See the walking rules</a>.</p>
-        <button class="tick" type="button" data-tick="walk1" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
-      </li>
-
-      <li class="slot sit">
-        <div class="slot-when"><span class="time">2:30 pm</span><span class="dur">45 min</span></div>
-        <h3>Sitting 2</h3>
-        <p class="cue">They come back from walking. We sit together in noble silence.</p>
-        <button class="tick" type="button" data-tick="sit2" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
-      </li>
-
-      <li class="slot walk">
-        <div class="slot-when"><span class="time">3:15 pm</span><span class="dur">about 30 min</span></div>
-        <h3>Walking 2</h3>
-        <p class="cue">Dismiss the sitting. Same walking instructions and the same rules: stay off the paths, away from the tunnel, in one straight line, without crossing. Again, they walk until I ring the bell; everyone slowly comes back, and we start again.</p>
-        <button class="tick" type="button" data-tick="walk2" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
-      </li>
-
-      <li class="slot sit">
-        <div class="slot-when"><span class="time">3:45 pm</span><span class="dur">45 min</span></div>
-        <h3>Sitting 3</h3>
-        <p class="cue">They come back. Last sitting: we sit together in noble silence.</p>
-        <button class="tick" type="button" data-tick="sit3" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
-      </li>
-
-      <li class="slot admin">
-        <div class="slot-when"><span class="time">4:30 pm</span><span class="dur">30 min</span></div>
-        <h3>Q&amp;A</h3>
-        <p class="cue">Open for questions and answers, until 5:00 pm. Often there is just enough time for them.</p>
-        <button class="tick" type="button" data-tick="qa" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
-      </li>
+  <!-- 04 · Walking meditation -->
+  <section class="card walk-card" id="walking" aria-labelledby="walking-title">
+    <h2 id="walking-title"><span class="num">04</span> Walking meditation</h2>
+    <p class="hint">Two rounds, after the first sitting and after the second. Around 30 minutes each, but really until I ring the bell.</p>
+    <div class="bell-note">
+      <span class="bell-note-text"><strong>It ends with the bell.</strong> I ring the bell. Then everyone slowly comes back, and we start again.</span>
+      <button class="tick check-only" type="button" data-tick="walk-bell" aria-pressed="false" aria-label="Bell reminder"><span class="box" aria-hidden="true"></span></button>
+    </div>
+    <p class="walk-intro">Before we set off, I give a few short instructions on <strong>how to walk</strong>. Then the rules, plainly:</p>
+    <ol class="rules">
+      <li><span class="rule-text"><strong>Off the paths.</strong> Do not walk on the paths where people are walking towards something.</span><button class="tick check-only" type="button" data-tick="walk-rule-paths" aria-pressed="false" aria-label="Rule: off the paths"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>Away from the tunnel.</strong> Do not walk there, and keep clear of the tunnel area.</span><button class="tick check-only" type="button" data-tick="walk-rule-tunnel" aria-pressed="false" aria-label="Rule: away from the tunnel"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>One straight line.</strong> Outside those places, people may walk in a straight line.</span><button class="tick check-only" type="button" data-tick="walk-rule-line" aria-pressed="false" aria-label="Rule: one straight line"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>Do not cross each other.</strong> Try to keep to your own line and not cross one another.</span><button class="tick check-only" type="button" data-tick="walk-rule-cross" aria-pressed="false" aria-label="Rule: do not cross each other"><span class="box" aria-hidden="true"></span></button></li>
     </ol>
-
-    <p class="finish"><strong>5:00 pm</strong> <span>Thank you and close. <a href="#closing" style="color: var(--pine); font-weight: 600; text-underline-offset: 3px;">The four thank-yous</a></span></p>
   </section>
-
-  <!-- 06 · Closing thanks -->
+  <!-- 05 · Closing thanks -->
   <section class="card closing-card" id="closing" aria-labelledby="closing-title">
-    <h2 id="closing-title"><span class="num">06</span> At the end, thank you</h2>
-    <p class="hint">Before everyone leaves, these four things:</p>
+    <h2 id="closing-title"><span class="num">05</span> At the end, thank you</h2>
+    <p class="hint">Before everyone leaves, these six things:</p>
     <ul class="checklist">
       <li><button class="tick" type="button" data-tick="thanks-all" aria-pressed="false"><span class="box" aria-hidden="true"></span><span>Thank everyone for coming.</span></button></li>
       <li><button class="tick" type="button" data-tick="thanks-types" aria-pressed="false"><span class="box" aria-hidden="true"></span><span>Remind them there are different types of meditation.</span></button></li>
       <li><button class="tick" type="button" data-tick="thanks-more" aria-pressed="false"><span class="box" aria-hidden="true"></span><span>Encourage them to practise more often.</span></button></li>
       <li><button class="tick" type="button" data-tick="thanks-org" aria-pressed="false"><span class="box" aria-hidden="true"></span><span>Thank the people who organise.</span></button></li>
+      <li><button class="tick" type="button" data-tick="thanks-monthly" aria-pressed="false"><span class="box" aria-hidden="true"></span><span>Remind everyone: we do this every last Sunday of the month.</span></button></li>
+      <li><button class="tick" type="button" data-tick="thanks-cushions" aria-pressed="false"><span class="box" aria-hidden="true"></span><span>Ask everyone to pick up their cushions and mats and put them back at the front.</span></button></li>
     </ul>
     <p class="closing-line">Then let the silence close the day.</p>
   </section>
-
-  <!-- 07 · Notes -->
+  <!-- 06 · Notes -->
   <section class="card notes-card" aria-labelledby="notes-title">
-    <h2 id="notes-title"><span class="num">07</span> My notes today</h2>
+    <h2 id="notes-title"><span class="num">06</span> My notes today</h2>
     <p class="hint">Comments for next time. Saved on this phone only, and cleared when the day changes.</p>
     <label for="notes" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;">Notes for today</label>
     <textarea id="notes" rows="5" placeholder="What worked, what to change, what to remember for next month…" autocapitalize="sentences" spellcheck="true"></textarea>
@@ -905,6 +969,66 @@
       <span class="status" id="save-status" role="status" aria-live="polite"></span>
       <button class="reset" id="reset" type="button">Clear today’s ticks &amp; notes</button>
     </div>
+  </section>
+  <!-- 07 · Schedule -->
+  <section class="card schedule-card" id="schedule" aria-labelledby="schedule-title">
+    <h2 id="schedule-title"><span class="num">07</span> The afternoon, loosely</h2>
+    <p class="hint">Times are a guide. Tick as we go; ticks clear each day.</p>
+
+    <ol class="agenda">
+      <li class="agenda-row admin">
+        <span class="agenda-time">12:45 pm</span>
+        <span class="agenda-title">Arrival &amp; seat setup</span>
+        <button class="tick agenda-tick" type="button" data-tick="arrival" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
+      </li>
+
+      <li class="agenda-row admin">
+        <span class="agenda-time">1:00 pm</span>
+        <span class="agenda-title">Welcome &amp; orientation</span>
+        <button class="tick agenda-tick" type="button" data-tick="welcome" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
+      </li>
+
+      <li class="agenda-row sit">
+        <span class="agenda-time">1:15 pm</span>
+        <span class="agenda-title">Sitting 1</span>
+        <button class="tick agenda-tick" type="button" data-tick="sit1" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
+      </li>
+
+      <li class="agenda-row walk">
+        <span class="agenda-time">2:00 pm</span>
+        <span class="agenda-title">Walking 1</span>
+        <button class="tick agenda-tick" type="button" data-tick="walk1" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
+      </li>
+
+      <li class="agenda-row sit">
+        <span class="agenda-time">2:30 pm</span>
+        <span class="agenda-title">Sitting 2</span>
+        <button class="tick agenda-tick" type="button" data-tick="sit2" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
+      </li>
+
+      <li class="agenda-row walk">
+        <span class="agenda-time">3:15 pm</span>
+        <span class="agenda-title">Walking 2</span>
+        <button class="tick agenda-tick" type="button" data-tick="walk2" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
+      </li>
+
+      <li class="agenda-row sit">
+        <span class="agenda-time">3:45 pm</span>
+        <span class="agenda-title">Sitting 3</span>
+        <button class="tick agenda-tick" type="button" data-tick="sit3" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
+      </li>
+
+      <li class="agenda-row admin">
+        <span class="agenda-time">4:30 pm</span>
+        <span class="agenda-title">Q&amp;A</span>
+        <button class="tick agenda-tick" type="button" data-tick="qa" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
+      </li>
+
+      <li class="agenda-row end">
+        <span class="agenda-time">5:00 pm</span>
+        <span class="agenda-title">Thank you &amp; close</span>
+      </li>
+    </ol>
   </section>
 
   <p class="footer">Meditation Day · teacher’s copy<br>Ticks and notes stay on this device and clear each day.</p>
@@ -993,8 +1117,8 @@
       if (label) {
         label.textContent = on ? label.getAttribute("data-done") : label.getAttribute("data-idle");
       }
-      var slot = btn.closest ? btn.closest(".slot") : null;
-      if (slot) slot.classList.toggle("is-done", on);
+      var row = btn.closest ? btn.closest(".slot, .agenda-row") : null;
+      if (row) row.classList.toggle("is-done", on);
     });
   }
 
