@@ -256,6 +256,15 @@
 
   .guide dd strong { color: var(--pine-deep); }
 
+  .house-card {
+    background: linear-gradient(180deg, #fbfdf9 0%, #f4f8f2 100%);
+    border-color: #d3e0d3;
+  }
+
+  .house-card .guide dt { color: var(--pine); }
+  .house-card .guide > div { border-top-color: #dbe6da; }
+  .house-card .hint { color: #52665a; }
+
   /* ---------- Schedule timeline ---------- */
 
   .timeline {
@@ -427,6 +436,19 @@
 
   .walk-card h2 { color: #5d3320; }
   .walk-card .hint { color: #7a5a48; }
+
+  .bell-note {
+    margin: 0 0 14px;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: rgba(255, 253, 248, 0.75);
+    border: 1px solid #e8cdb8;
+    font-size: 0.97rem;
+    line-height: 1.5;
+    color: #43342b;
+  }
+
+  .bell-note strong { color: var(--clay-deep); }
 
   .walk-intro {
     margin: 0 0 14px;
@@ -666,9 +688,23 @@
     </dl>
   </section>
 
-  <!-- 03 · Schedule -->
+  <!-- 03 · House rules and practical reminders -->
+  <section class="card house-card" id="house" aria-labelledby="house-title">
+    <h2 id="house-title"><span class="num">03</span> House rules &amp; practical reminders</h2>
+    <p class="hint">Say these at the start, before we sit. Some people do not know the place or the house rules.</p>
+    <dl class="guide">
+      <div><dt>Phones</dt><dd><strong>Completely off, not on vibrate.</strong> Ask at the start, and check again if needed. Last time I asked four or five times and a phone still rang. I can hear a phone vibrating from all the way over here.</dd></div>
+      <div><dt>Talking</dt><dd><strong>If you want to talk, don’t.</strong> Noble silence is observed throughout. People who do not know the place often like to talk; talking is usually the biggest thing to watch for.</dd></div>
+      <div><dt>Eating</dt><dd><strong>No eating in the monastery.</strong> If you need to eat, eat outside the monastery.</dd></div>
+      <div><dt>Drinking</dt><dd>Drinking is fine. Point out where the water is, over there.</dd></div>
+      <div><dt>Toilets</dt><dd>Show where the toilets are, in case anyone needs them.</dd></div>
+      <div><dt>Leaving</dt><dd><strong>You can leave at any time.</strong> Still, we start together at 1:00 pm, and everyone follows the house rules and keeps silence while here.</dd></div>
+    </dl>
+  </section>
+
+  <!-- 04 · Schedule -->
   <section class="card" id="schedule" aria-labelledby="schedule-title">
-    <h2 id="schedule-title"><span class="num">03</span> The afternoon, loosely</h2>
+    <h2 id="schedule-title"><span class="num">04</span> The afternoon, loosely</h2>
     <p class="hint">Matches the public schedule. Tick as we go; ticks clear each day.</p>
 
     <ol class="timeline">
@@ -682,7 +718,7 @@
       <li class="slot start">
         <div class="slot-when"><span class="time">1:00 pm</span><span class="dur">15 min</span></div>
         <h3>Welcome &amp; orientation</h3>
-        <p class="cue">Strict start at 1:00 pm: no entry after. Welcome everyone and ask for noble silence from now on. Say that the main part is silence, not my talk, and why we keep it. Mention the language mix (English and basic conversational Cantonese), that people may leave earlier or stay to the end, and explain the walking rules before we walk.</p>
+        <p class="cue">Strict start at 1:00 pm: no entry after. Welcome everyone and ask for noble silence from now on. Say that the main part is silence, not my talk, and why we keep it. Mention the language mix (English and basic conversational Cantonese) and that people may leave earlier or stay to the end. Then the practical reminders: phones completely off, where the water and toilets are, no eating here, and the walking rules before we walk. <a href="#house">House reminders</a>.</p>
         <button class="tick" type="button" data-tick="welcome" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
       </li>
 
@@ -694,9 +730,9 @@
       </li>
 
       <li class="slot walk">
-        <div class="slot-when"><span class="time">2:00 pm</span><span class="dur">30 min</span></div>
+        <div class="slot-when"><span class="time">2:00 pm</span><span class="dur">about 30 min</span></div>
         <h3>Walking 1</h3>
-        <p class="cue">Dismiss the sitting. Give short instructions on how to walk, then the rules: off the paths, away from the tunnel, one straight line, do not cross. <a href="#walking">See the walking rules</a>.</p>
+        <p class="cue">Dismiss the sitting. Give short instructions on how to walk, then the rules: off the paths, away from the tunnel, one straight line, do not cross. They walk until I ring the bell; at the bell everyone slowly comes back, and then we start again. <a href="#walking">See the walking rules</a>.</p>
         <button class="tick" type="button" data-tick="walk1" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
       </li>
 
@@ -708,9 +744,9 @@
       </li>
 
       <li class="slot walk">
-        <div class="slot-when"><span class="time">3:15 pm</span><span class="dur">30 min</span></div>
+        <div class="slot-when"><span class="time">3:15 pm</span><span class="dur">about 30 min</span></div>
         <h3>Walking 2</h3>
-        <p class="cue">Dismiss the sitting. Same walking instructions and the same rules: stay off the paths, away from the tunnel, in one straight line, without crossing.</p>
+        <p class="cue">Dismiss the sitting. Same walking instructions and the same rules: stay off the paths, away from the tunnel, in one straight line, without crossing. Again, they walk until I ring the bell; everyone slowly comes back, and we start again.</p>
         <button class="tick" type="button" data-tick="walk2" aria-pressed="false"><span class="box" aria-hidden="true"></span><span class="tick-label" data-idle="Mark done" data-done="Done">Mark done</span></button>
       </li>
 
@@ -732,10 +768,11 @@
     <p class="finish"><strong>5:00 pm</strong> <span>Thank you and close. <a href="#closing" style="color: var(--pine); font-weight: 600; text-underline-offset: 3px;">The four thank-yous</a></span></p>
   </section>
 
-  <!-- 04 · Walking meditation -->
+  <!-- 05 · Walking meditation -->
   <section class="card walk-card" id="walking" aria-labelledby="walking-title">
-    <h2 id="walking-title"><span class="num">04</span> Walking meditation</h2>
-    <p class="hint">Two rounds of 30 minutes: after the first sitting and after the second.</p>
+    <h2 id="walking-title"><span class="num">05</span> Walking meditation</h2>
+    <p class="hint">Two rounds, after the first sitting and after the second. Around 30 minutes each, but really until I ring the bell.</p>
+    <p class="bell-note"><strong>It ends with the bell.</strong> I ring the bell. Then everyone slowly comes back, and we start again.</p>
     <p class="walk-intro">Before we set off, I give a few short instructions on <strong>how to walk</strong>. Then the rules, plainly:</p>
     <ol class="rules">
       <li><strong>Off the paths.</strong> Do not walk on the paths where people are walking towards something.</li>
@@ -745,9 +782,9 @@
     </ol>
   </section>
 
-  <!-- 05 · Closing thanks -->
+  <!-- 06 · Closing thanks -->
   <section class="card" id="closing" aria-labelledby="closing-title">
-    <h2 id="closing-title"><span class="num">05</span> At the end, thank you</h2>
+    <h2 id="closing-title"><span class="num">06</span> At the end, thank you</h2>
     <p class="hint">Before everyone leaves, these four things:</p>
     <ul class="checklist">
       <li><button class="tick" type="button" data-tick="thanks-all" aria-pressed="false"><span class="box" aria-hidden="true"></span><span>Thank everyone for coming.</span></button></li>
@@ -758,9 +795,9 @@
     <p class="closing-line">Then let the silence close the day.</p>
   </section>
 
-  <!-- 06 · Notes -->
+  <!-- 07 · Notes -->
   <section class="card notes-card" aria-labelledby="notes-title">
-    <h2 id="notes-title"><span class="num">06</span> My notes today</h2>
+    <h2 id="notes-title"><span class="num">07</span> My notes today</h2>
     <p class="hint">Comments for next time. Saved on this phone only, and cleared when the day changes.</p>
     <label for="notes" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;">Notes for today</label>
     <textarea id="notes" rows="5" placeholder="What worked, what to change, what to remember for next month…" autocapitalize="sentences" spellcheck="true"></textarea>

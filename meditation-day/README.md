@@ -10,10 +10,11 @@ A small, phone-first page that the teacher keeps open during the monthly Sunday 
 
 1. **Before we begin** – the heart of the day: silence is the main teacher, not the talk. Purpose of silence and what to tell people.
 2. **What they have been told** – the public guidelines: language, arrival, strict start, leaving, noble silence.
-3. **The afternoon, loosely** – the published time guide from 12:45 pm arrival to 5:00 pm close, Malaysian time, with short cues and a tick button for each part.
-4. **Walking meditation** – the reminder to give short walking instructions and the four rules for the walking area.
-5. **At the end, thank you** – four closing thank-yous as a tick list.
-6. **My notes today** – a free-text box for comments to carry to next month.
+3. **House rules & practical reminders** – the things the teacher tends to forget to say at the start: phones completely off, no talking, no eating inside the monastery, drinking and water, toilets, leaving at any time.
+4. **The afternoon, loosely** – the published time guide from 12:45 pm arrival to 5:00 pm close, Malaysian time, with short cues and a tick button for each part.
+5. **Walking meditation** – the reminder to give short walking instructions, the bell that ends each walk, and the four rules for the walking area.
+6. **At the end, thank you** – four closing thank-yous as a tick list.
+7. **My notes today** – a free-text box for comments to carry to next month.
 
 ## Public guidelines (Sunday Practice Afternoons)
 
@@ -24,6 +25,15 @@ A small, phone-first page that the teacher keeps open during the monthly Sunday 
 - **Silence:** noble silence is observed throughout the practice.
 - Everyone is welcome.
 - Held on the last Sunday of each month.
+
+## House rules and practical reminders (say at the start)
+
+- **Phones:** ask everyone to switch phones completely off, not just to vibrate. Ask and check again if needed; a vibrating phone can be heard from across the room, and last time a phone rang after being asked four or five times.
+- **Talking:** if you want to talk, don't. Talking is usually the biggest thing to watch for, especially with people who do not know the place.
+- **Eating:** no eating in the monastery. If you need to eat, eat outside the monastery.
+- **Drinking:** drinking is fine. Point out where the water is.
+- **Toilets:** show where they are, in case anyone needs them.
+- **Leaving:** anyone can leave at any time. We still start together strictly at 1:00 pm, and everyone follows the house rules while here.
 
 ## Ticks and notes
 
@@ -40,12 +50,14 @@ Every last Sunday of the month, 1:00 pm to 5:00 pm (Asia/Kuala_Lumpur, GMT+8). T
 | 12:45 pm | Arrival & seat setup | 15 min |
 | 1:00 pm | Welcome & orientation | 15 min |
 | 1:15 pm | Sitting 1 | 45 min |
-| 2:00 pm | Walking 1 | 30 min |
+| 2:00 pm | Walking 1 | about 30 min, until the bell |
 | 2:30 pm | Sitting 2 | 45 min |
-| 3:15 pm | Walking 2 | 30 min |
+| 3:15 pm | Walking 2 | about 30 min, until the bell |
 | 3:45 pm | Sitting 3 | 45 min |
 | 4:30 pm | Q&A | 30 min |
 | 5:00 pm | Thank you and close | – |
+
+**The bell ends each walk.** Walking lasts around 30 minutes, but really it lasts until the teacher rings the bell. At the bell, everyone slowly comes back, and then the next sitting starts. If a walk runs longer, the later times move with it; the public schedule is the shape of the afternoon, not a clock.
 
 ## How to update
 
