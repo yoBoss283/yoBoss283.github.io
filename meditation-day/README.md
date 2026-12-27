@@ -11,10 +11,11 @@ A small, phone-first page that the teacher keeps open during the monthly Sunday 
 1. **What they have been told** (soft sage green) – the public guidelines: language, arrival, strict start, leaving, noble silence.
 2. **House rules & practical reminders** (soft butter sand) – the things the teacher tends to forget to say at the start: phones completely off, no pictures except Mei Ken for the group, no talking, no eating inside the monastery, drinking and water, toilets, leaving at any time, thanking everyone for coming, and asking whether there are any first timers. Each row has a small tick box.
 3. **Before we begin** (soft eucalyptus) – the heart of the day: silence is the main teacher, not the talk. It can be difficult or it may not be, so bear with it and figure out what works; I can only guide you, you walk it. Also the bell that ends each sitting and walk, the purpose of silence, and what to tell people. Each item has a small tick box.
-4. **Walking meditation** (soft terracotta) – short walking instructions, the bell that ends each walk, and the four rules for the walking area. The bell note and each rule have a small tick box.
-5. **At the end, thank you** (soft dusty rose) – six closing things as a tick list: four thank-yous, the monthly last-Sunday reminder, and asking everyone to pick up their cushions and mats and put them back at the front.
-6. **My notes today** (soft lavender) – a free-text box for comments to carry to next month.
-7. **The afternoon, loosely** (soft powder blue) – at the very bottom: a compact times-and-titles schedule from 12:45 pm arrival to 5:00 pm close, with a tick button on each part. No descriptions.
+4. **For beginners** (soft stone) – used after the first sitting: ask if anyone is new, take them aside, show how to sit (changing legs, using cushions, or a chair), and explain that attention can be trained, like a young person learning to drive (everything feels overwhelming at first), what to look at and look for, and that it is difficult at first but we get used to it. Each item has a small tick box.
+5. **Walking meditation** (soft terracotta) – short walking instructions, the bell that ends each walk, and the four rules for the walking area. The bell note and each rule have a small tick box.
+6. **At the end, thank you** (soft dusty rose) – six closing things as a tick list: four thank-yous, the monthly last-Sunday reminder, and asking everyone to pick up their cushions and mats and put them back at the front.
+7. **My notes today** (soft lavender) – a free-text box for comments to carry to next month.
+8. **The afternoon, loosely** (soft powder blue) – at the very bottom: a compact times-and-titles schedule from 12:45 pm arrival to 5:00 pm close, with a tick button on each part. No descriptions.
 
 ## Public guidelines (Sunday Practice Afternoons)
 
@@ -38,6 +39,15 @@ A small, phone-first page that the teacher keeps open during the monthly Sunday 
 - **Thanks:** thank everyone for coming.
 - **First timers:** ask at the end of the house rules, "Is anyone here for the first time?" and welcome them.
 
+## For beginners (after the first sitting)
+
+- Ask if anyone is here for the first time, and take them aside after the first sitting.
+- Show the ways of sitting: how to change your legs, how to use the cushions, and that sitting on a chair is fine too.
+- Mindfulness and attention are things we learn and improve.
+- Like a young person learning to drive: everything feels overwhelming at first, and our mind can feel like that too.
+- It is learning what to look at, what to look for, and how to train our attention, which is always there.
+- It is difficult at the beginning. That is normal, and it is something we get used to.
+
 ## The bell
 
 **Both sittings and walks end with the bell.** We sit around 45 minutes and walk around 30 minutes, but really each period lasts until the teacher rings the bell. At the walking bell, everyone slowly comes back, and then the next sitting starts. If a sitting or walk runs longer, the later times move with it; the schedule is the shape of the afternoon, not a clock.
@@ -53,7 +63,7 @@ A small, phone-first page that the teacher keeps open during the monthly Sunday 
 
 ## Ticks and notes
 
-- Tick boxes appear on the reminder rows in House rules, Before we begin and Walking meditation, on each closing item, and on each compact schedule row. They are small boxes with no words; the closing list and schedule keep their readable labels.
+- Tick boxes appear on the reminder rows in House rules, Before we begin, For beginners and Walking meditation, on each closing item, and on each compact schedule row. They are small boxes with no words; the closing list and schedule keep their readable labels.
 - Ticks and notes are saved in the browser on the device where the page is open (simple browser storage, no account, no server).
 - They clear automatically when the calendar day changes in Malaysian time. A "Clear today's ticks & notes" button resets them by hand.
 - Nothing typed on the page is sent anywhere or saved in this repository.
