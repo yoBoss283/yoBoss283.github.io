@@ -726,6 +726,27 @@
 
   .rules strong { color: var(--clay-deep); }
 
+  /* Same numbered rule-card layout, with each section's own soft colour */
+  .told-card .rules li { background: rgba(255, 253, 248, 0.72); border-color: #d0e4d5; color: #31473e; }
+  .told-card .rules li::before { background: #2a6b54; }
+  .told-card .rules strong { color: #1f4a3d; }
+  .told-card .tick.check-only { flex: none; margin: 0 -2px 0 0; color: #2a6b54; }
+
+  .house-card .rules li { background: rgba(255, 253, 248, 0.72); border-color: #eadfbf; color: #42392b; }
+  .house-card .rules li::before { background: #80601a; }
+  .house-card .rules strong { color: #5a4115; }
+  .house-card .tick.check-only { flex: none; margin: 0 -2px 0 0; color: #80601a; }
+
+  .purpose .rules li { background: rgba(255, 253, 248, 0.72); border: 1px solid #c8ded6; border-radius: 14px; padding: 8px 6px 8px 52px; font-size: 0.96rem; line-height: 1.45; color: #2f463f; }
+  .purpose .rules li::before { background: #2a7066; }
+  .purpose .rules strong { color: #173d37; }
+  .purpose .tick.check-only { flex: none; margin: 0 -2px 0 0; color: #2a7066; }
+
+  .beginner-card .rules li { background: rgba(255, 253, 248, 0.72); border-color: #dbd3c3; color: #3d372c; }
+  .beginner-card .rules li::before { background: #6a5b3e; }
+  .beginner-card .rules strong { color: #2f2a20; }
+  .beginner-card .tick.check-only { flex: none; margin: 0 -2px 0 0; color: #6a5b3e; }
+
   /* ---------- 06 · Closing checklist (soft dusty rose) ---------- */
 
   .closing-card {
@@ -944,43 +965,43 @@
   <section class="card told-card" aria-labelledby="guide-title">
     <h2 id="guide-title"><span class="num">01</span> What they have been told</h2>
     <p class="hint">The public guidelines for Sunday Practice Afternoons. Everyone is welcome. Hold to these.</p>
-    <dl class="guide">
-      <div><dt>Language</dt><dd>A mix of English and basic conversational Cantonese, so everyone feels included.</dd></div>
-      <div><dt>Arrival</dt><dd>12:45 pm – 1:00 pm for arrival and seat setup.</dd></div>
-      <div><dt>Start</dt><dd><strong>Strictly 1:00 pm.</strong> No entry after 1:00 pm.</dd></div>
-      <div><dt>Leaving</dt><dd>People may leave earlier if needed, or stay until the end.</dd></div>
-      <div><dt>Silence</dt><dd>Noble silence is observed throughout the practice.</dd></div>
-    </dl>
+    <ol class="rules">
+      <li><span class="rule-text"><strong>Language.</strong> A mix of English and basic conversational Cantonese, so everyone feels included.</span><button class="tick check-only" type="button" data-tick="told-language" aria-pressed="false" aria-label="Language reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>Arrival.</strong> 12:45 pm – 1:00 pm for arrival and seat setup.</span><button class="tick check-only" type="button" data-tick="told-arrival" aria-pressed="false" aria-label="Arrival reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>Start.</strong> Strictly 1:00 pm. No entry after 1:00 pm.</span><button class="tick check-only" type="button" data-tick="told-start" aria-pressed="false" aria-label="Start reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>Leaving.</strong> People may leave earlier if needed, or stay until the end.</span><button class="tick check-only" type="button" data-tick="told-leaving" aria-pressed="false" aria-label="Leaving reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>Silence.</strong> Noble silence is observed throughout the practice.</span><button class="tick check-only" type="button" data-tick="told-silence" aria-pressed="false" aria-label="Silence reminder"><span class="box" aria-hidden="true"></span></button></li>
+    </ol>
   </section>
   <!-- 02 · House rules and practical reminders -->
   <section class="card house-card" id="house" aria-labelledby="house-title">
     <h2 id="house-title"><span class="num">02</span> House rules &amp; practical reminders</h2>
     <p class="hint">Say these at the start, before we sit. Some people do not know the place or the house rules.</p>
-    <dl class="guide">
-      <div class="has-tick"><dt>Phones</dt><dd><strong>Completely off, not on vibrate.</strong> Ask at the start, and check again if needed. Last time I asked four or five times and a phone still rang. I can hear a phone vibrating from all the way over here.</dd><button class="tick check-only" type="button" data-tick="house-phones" aria-pressed="false" aria-label="Phones reminder"><span class="box" aria-hidden="true"></span></button></div>
-      <div class="has-tick"><dt>Photos</dt><dd><strong>No taking pictures.</strong> Mei Ken is the one exception: she may take some pictures for the group, and they will be shared with everyone later.</dd><button class="tick check-only" type="button" data-tick="house-photos" aria-pressed="false" aria-label="Photos reminder"><span class="box" aria-hidden="true"></span></button></div>
-      <div class="has-tick"><dt>Talking</dt><dd><strong>If you want to talk, don’t.</strong> Noble silence is observed throughout. People who do not know the place often like to talk; talking is usually the biggest thing to watch for.</dd><button class="tick check-only" type="button" data-tick="house-talking" aria-pressed="false" aria-label="Talking reminder"><span class="box" aria-hidden="true"></span></button></div>
-      <div class="has-tick"><dt>Eating</dt><dd><strong>No eating in the monastery.</strong> If you need to eat, eat outside the monastery.</dd><button class="tick check-only" type="button" data-tick="house-eating" aria-pressed="false" aria-label="Eating reminder"><span class="box" aria-hidden="true"></span></button></div>
-      <div class="has-tick"><dt>Drinking</dt><dd>Drinking is fine. Point out where the water is, over there.</dd><button class="tick check-only" type="button" data-tick="house-drinking" aria-pressed="false" aria-label="Drinking water reminder"><span class="box" aria-hidden="true"></span></button></div>
-      <div class="has-tick"><dt>Toilets</dt><dd>Show where the toilets are, in case anyone needs them.</dd><button class="tick check-only" type="button" data-tick="house-toilets" aria-pressed="false" aria-label="Toilets reminder"><span class="box" aria-hidden="true"></span></button></div>
-      <div class="has-tick"><dt>Leaving</dt><dd><strong>You can leave at any time.</strong> Still, we start together at 1:00 pm, and everyone follows the house rules and keeps silence while here.</dd><button class="tick check-only" type="button" data-tick="house-leaving" aria-pressed="false" aria-label="Leaving reminder"><span class="box" aria-hidden="true"></span></button></div>
-      <div class="has-tick"><dt>Thanks</dt><dd><strong>Thank everyone for coming.</strong></dd><button class="tick check-only" type="button" data-tick="house-thanks" aria-pressed="false" aria-label="Thank everyone for coming"><span class="box" aria-hidden="true"></span></button></div>
-      <div class="has-tick"><dt>First timers</dt><dd><strong>Ask at the end: “Is anyone here for the first time?”</strong> Welcome them.</dd><button class="tick check-only" type="button" data-tick="house-first-timers" aria-pressed="false" aria-label="First timers question"><span class="box" aria-hidden="true"></span></button></div>
-    </dl>
+    <ol class="rules">
+      <li><span class="rule-text"><strong>Phones.</strong> Completely off, not on vibrate. Ask at the start, and check again if needed. Last time I asked four or five times and a phone still rang. I can hear a phone vibrating from all the way over here.</span><button class="tick check-only" type="button" data-tick="house-phones" aria-pressed="false" aria-label="Phones reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>Photos.</strong> No taking pictures. Mei Ken is the one exception: she may take some pictures for the group, and they will be shared with everyone later.</span><button class="tick check-only" type="button" data-tick="house-photos" aria-pressed="false" aria-label="Photos reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>Talking.</strong> If you want to talk, don’t. Noble silence is observed throughout. People who do not know the place often like to talk; talking is usually the biggest thing to watch for.</span><button class="tick check-only" type="button" data-tick="house-talking" aria-pressed="false" aria-label="Talking reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>Eating.</strong> No eating in the monastery. If you need to eat, eat outside the monastery.</span><button class="tick check-only" type="button" data-tick="house-eating" aria-pressed="false" aria-label="Eating reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>Drinking.</strong> Drinking is fine. Point out where the water is, over there.</span><button class="tick check-only" type="button" data-tick="house-drinking" aria-pressed="false" aria-label="Drinking water reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>Toilets.</strong> Show where the toilets are, in case anyone needs them.</span><button class="tick check-only" type="button" data-tick="house-toilets" aria-pressed="false" aria-label="Toilets reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>Leaving.</strong> You can leave at any time. Still, we start together at 1:00 pm, and everyone follows the house rules and keeps silence while here.</span><button class="tick check-only" type="button" data-tick="house-leaving" aria-pressed="false" aria-label="Leaving reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>Thanks.</strong> Thank everyone for coming.</span><button class="tick check-only" type="button" data-tick="house-thanks" aria-pressed="false" aria-label="Thank everyone for coming"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>First timers.</strong> Ask at the end: “Is anyone here for the first time?” Welcome them.</span><button class="tick check-only" type="button" data-tick="house-first-timers" aria-pressed="false" aria-label="First timers question"><span class="box" aria-hidden="true"></span></button></li>
+    </ol>
   </section>
   <!-- 03 · Before we begin -->
   <section class="card purpose" aria-labelledby="purpose-title">
     <h2 id="purpose-title"><span class="num">03</span> Before we begin</h2>
     <p class="lead">Silence is the main teacher today. <span>Not me.</span></p>
-    <ul>
-      <li class="purpose-item"><span class="purpose-text"><strong>It can be difficult, or it may not be.</strong> Bear with it, and figure out what works for you. I can only guide you; you walk it.</span><button class="tick check-only" type="button" data-tick="purpose-difficult" aria-pressed="false" aria-label="It can be difficult reminder"><span class="box" aria-hidden="true"></span></button></li>
-      <li class="purpose-item"><span class="purpose-text"><strong>Noble silence from the start.</strong> Tell them plainly: this afternoon is spent in silence. Then I keep it too.</span><button class="tick check-only" type="button" data-tick="purpose-silence" aria-pressed="false" aria-label="Noble silence reminder"><span class="box" aria-hidden="true"></span></button></li>
-      <li class="purpose-item"><span class="purpose-text"><strong>The main part is not my talking.</strong> We sit together. That is what we came for. My words only set the frame.</span><button class="tick check-only" type="button" data-tick="purpose-not-talk" aria-pressed="false" aria-label="Silence is the main part reminder"><span class="box" aria-hidden="true"></span></button></li>
-      <li class="purpose-item"><span class="purpose-text"><strong>The bell ends each period.</strong> We sit around 45 minutes and walk around 30 minutes, but really it is until I ring the bell. At the walking bell, everyone slowly comes back, and we start again.</span><button class="tick check-only" type="button" data-tick="purpose-bell" aria-pressed="false" aria-label="Bell endings reminder"><span class="box" aria-hidden="true"></span></button></li>
-      <li class="purpose-item"><span class="purpose-text"><strong>Why silence.</strong> We take one thing out of ordinary life and sit together quietly. Be comfortable with silence. Be comfortable with yourself. In that quiet, allow yourself to experience yourself fully, without needing other people.</span><button class="tick check-only" type="button" data-tick="purpose-why" aria-pressed="false" aria-label="Why silence reminder"><span class="box" aria-hidden="true"></span></button></li>
-      <li class="purpose-item"><span class="purpose-text"><strong>It can feel strange.</strong> That is all right. It is not a test. It is an opportunity to see oneself.</span><button class="tick check-only" type="button" data-tick="purpose-strange" aria-pressed="false" aria-label="Silence can feel strange reminder"><span class="box" aria-hidden="true"></span></button></li>
-      <li class="purpose-item"><span class="purpose-text"><strong>Different paths exist.</strong> Mention that there are different types of meditation, and encourage them to practise more often.</span><button class="tick check-only" type="button" data-tick="purpose-paths" aria-pressed="false" aria-label="Different types of meditation reminder"><span class="box" aria-hidden="true"></span></button></li>
-    </ul>
+    <ol class="rules">
+      <li><span class="rule-text"><strong>It can be difficult, or it may not be.</strong> Bear with it, and figure out what works for you. I can only guide you; you walk it.</span><button class="tick check-only" type="button" data-tick="purpose-difficult" aria-pressed="false" aria-label="It can be difficult reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>Noble silence from the start.</strong> Tell them plainly: this afternoon is spent in silence. Then I keep it too.</span><button class="tick check-only" type="button" data-tick="purpose-silence" aria-pressed="false" aria-label="Noble silence reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>The main part is not my talking.</strong> We sit together. That is what we came for. My words only set the frame.</span><button class="tick check-only" type="button" data-tick="purpose-not-talk" aria-pressed="false" aria-label="Silence is the main part reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>The bell ends each period.</strong> We sit around 45 minutes and walk around 30 minutes, but really it is until I ring the bell. At the walking bell, everyone slowly comes back, and we start again.</span><button class="tick check-only" type="button" data-tick="purpose-bell" aria-pressed="false" aria-label="Bell endings reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>Why silence.</strong> We take one thing out of ordinary life and sit together quietly. Be comfortable with silence. Be comfortable with yourself. In that quiet, allow yourself to experience yourself fully, without needing other people.</span><button class="tick check-only" type="button" data-tick="purpose-why" aria-pressed="false" aria-label="Why silence reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>It can feel strange.</strong> That is all right. It is not a test. It is an opportunity to see oneself.</span><button class="tick check-only" type="button" data-tick="purpose-strange" aria-pressed="false" aria-label="Silence can feel strange reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>Different paths exist.</strong> Mention that there are different types of meditation, and encourage them to practise more often.</span><button class="tick check-only" type="button" data-tick="purpose-paths" aria-pressed="false" aria-label="Different types of meditation reminder"><span class="box" aria-hidden="true"></span></button></li>
+    </ol>
   </section>
   <!-- 04 · Walking meditation -->
   <section class="card walk-card" id="walking" aria-labelledby="walking-title">
@@ -1002,13 +1023,13 @@
   <section class="card beginner-card" aria-labelledby="beginner-title">
     <h2 id="beginner-title"><span class="num">05</span> For beginners</h2>
     <p class="hint">After the first sitting, I take beginners aside and explain a few simple things.</p>
-    <ul class="beginner-list">
-      <li><span class="beginner-text"><strong>How to sit.</strong> Show the ways: how to change your legs, how to use the cushions, and that sitting on a chair is fine too.</span><button class="tick check-only" type="button" data-tick="beginners-sit" aria-pressed="false" aria-label="How to sit reminder"><span class="box" aria-hidden="true"></span></button></li>
-      <li><span class="beginner-text"><strong>Attention can be trained.</strong> Mindfulness and attention are things we learn and improve.</span><button class="tick check-only" type="button" data-tick="beginners-attention" aria-pressed="false" aria-label="Attention can be trained reminder"><span class="box" aria-hidden="true"></span></button></li>
-      <li><span class="beginner-text"><strong>Like learning to drive.</strong> For a young person learning to drive, everything feels overwhelming at first. Our mind can feel like that too.</span><button class="tick check-only" type="button" data-tick="beginners-driving" aria-pressed="false" aria-label="Learning to drive reminder"><span class="box" aria-hidden="true"></span></button></li>
-      <li><span class="beginner-text"><strong>What to look for.</strong> It is learning what to look at, what to look for, and how to train our attention, which is always there.</span><button class="tick check-only" type="button" data-tick="beginners-look" aria-pressed="false" aria-label="What to look for reminder"><span class="box" aria-hidden="true"></span></button></li>
-      <li><span class="beginner-text"><strong>Difficult at first.</strong> That is normal. It is something we get used to.</span><button class="tick check-only" type="button" data-tick="beginners-difficult" aria-pressed="false" aria-label="Difficult at first reminder"><span class="box" aria-hidden="true"></span></button></li>
-    </ul>
+    <ol class="rules">
+      <li><span class="rule-text"><strong>How to sit.</strong> Show the ways: how to change your legs, how to use the cushions, and that sitting on a chair is fine too.</span><button class="tick check-only" type="button" data-tick="beginners-sit" aria-pressed="false" aria-label="How to sit reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>Attention can be trained.</strong> Mindfulness and attention are things we learn and improve.</span><button class="tick check-only" type="button" data-tick="beginners-attention" aria-pressed="false" aria-label="Attention can be trained reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>Like learning to drive.</strong> For a young person learning to drive, everything feels overwhelming at first. Our mind can feel like that too.</span><button class="tick check-only" type="button" data-tick="beginners-driving" aria-pressed="false" aria-label="Learning to drive reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>What to look for.</strong> It is learning what to look at, what to look for, and how to train our attention, which is always there.</span><button class="tick check-only" type="button" data-tick="beginners-look" aria-pressed="false" aria-label="What to look for reminder"><span class="box" aria-hidden="true"></span></button></li>
+      <li><span class="rule-text"><strong>Difficult at first.</strong> That is normal. It is something we get used to.</span><button class="tick check-only" type="button" data-tick="beginners-difficult" aria-pressed="false" aria-label="Difficult at first reminder"><span class="box" aria-hidden="true"></span></button></li>
+    </ol>
   </section>
   <!-- 06 · Closing thanks -->
   <section class="card closing-card" id="closing" aria-labelledby="closing-title">
