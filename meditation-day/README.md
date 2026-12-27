@@ -10,7 +10,7 @@ A small, phone-first page that the teacher keeps open during the monthly Sunday 
 
 1. **Before we begin** – the heart of the day: silence is the main teacher, not the talk. Purpose of silence and what to tell people.
 2. **What they have been told** – the public guidelines: language, arrival, strict start, leaving, noble silence.
-3. **House rules & practical reminders** – the things the teacher tends to forget to say at the start: phones completely off, no talking, no eating inside the monastery, drinking and water, toilets, leaving at any time.
+3. **House rules & practical reminders** – the things the teacher tends to forget to say at the start: phones completely off, no pictures, no talking, no eating inside the monastery, drinking and water, toilets, leaving at any time.
 4. **The afternoon, loosely** – the published time guide from 12:45 pm arrival to 5:00 pm close, Malaysian time, with short cues and a tick button for each part.
 5. **Walking meditation** – the reminder to give short walking instructions, the bell that ends each walk, and the four rules for the walking area.
 6. **At the end, thank you** – four closing thank-yous as a tick list.
@@ -29,6 +29,7 @@ A small, phone-first page that the teacher keeps open during the monthly Sunday 
 ## House rules and practical reminders (say at the start)
 
 - **Phones:** ask everyone to switch phones completely off, not just to vibrate. Ask and check again if needed; a vibrating phone can be heard from across the room, and last time a phone rang after being asked four or five times.
+- **Photos:** no taking pictures. Exception: Mei Ken may take some pictures for the group, and they will be shared with everyone later.
 - **Talking:** if you want to talk, don't. Talking is usually the biggest thing to watch for, especially with people who do not know the place.
 - **Eating:** no eating in the monastery. If you need to eat, eat outside the monastery.
 - **Drinking:** drinking is fine. Point out where the water is.
