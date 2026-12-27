@@ -9,8 +9,8 @@ A small, phone-first page that the teacher keeps open during the monthly Sunday 
 ## What is on the page
 
 1. **What they have been told** (soft sage green) – the public guidelines: language, arrival, strict start, leaving, noble silence.
-2. **House rules & practical reminders** (soft butter sand) – the things the teacher tends to forget to say at the start: phones completely off, no pictures except Mei Ken for the group, no talking, no eating inside the monastery, drinking and water, toilets, leaving at any time, and asking whether there are any first timers. Each row has a small tick box.
-3. **Before we begin** (soft eucalyptus) – the heart of the day: silence is the main teacher, not the talk. The bell ends each sitting and walk, the purpose of silence, and what to tell people. Each item has a small tick box.
+2. **House rules & practical reminders** (soft butter sand) – the things the teacher tends to forget to say at the start: phones completely off, no pictures except Mei Ken for the group, no talking, no eating inside the monastery, drinking and water, toilets, leaving at any time, thanking everyone for coming, and asking whether there are any first timers. Each row has a small tick box.
+3. **Before we begin** (soft eucalyptus) – the heart of the day: silence is the main teacher, not the talk. Thanking everyone for coming, the bell that ends each sitting and walk, the purpose of silence, and what to tell people. Each item has a small tick box.
 4. **Walking meditation** (soft terracotta) – short walking instructions, the bell that ends each walk, and the four rules for the walking area. The bell note and each rule have a small tick box.
 5. **At the end, thank you** (soft dusty rose) – six closing things as a tick list: four thank-yous, the monthly last-Sunday reminder, and asking everyone to pick up their cushions and mats and put them back at the front.
 6. **My notes today** (soft lavender) – a free-text box for comments to carry to next month.
@@ -35,6 +35,7 @@ A small, phone-first page that the teacher keeps open during the monthly Sunday 
 - **Drinking:** drinking is fine. Point out where the water is.
 - **Toilets:** show where they are, in case anyone needs them.
 - **Leaving:** anyone can leave at any time. We still start together strictly at 1:00 pm, and everyone follows the house rules while here.
+- **Thanks:** thank everyone for coming.
 - **First timers:** ask at the end of the house rules, "Is anyone here for the first time?" and welcome them.
 
 ## The bell
